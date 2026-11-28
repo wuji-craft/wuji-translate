@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "id": "default",
+  "nameKey": "glDefault",
+  "descriptionKey": "glDefaultDescription",
+  "enabledByDefault": true,
+  "domains": [
+    "*"
+  ],
+  "terms": [
+    {
+      "source": "OpenAI",
+      "target": "OpenAI",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "API",
+      "target": "API",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "GitHub",
+      "target": "GitHub",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "README",
+      "target": "README",
+      "targetLanguage": "zh-CN"
+    }
+  ]
+}

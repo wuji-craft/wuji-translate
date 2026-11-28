@@ -1,9 +1,21 @@
 {
+  "pageAutoUpdatePaused": {
+    "message": "网页内容持续变化。为避免额外的 API 费用，已暂停自动补翻。"
+  },
+  "pageAutoUpdateContinue": {
+    "message": "继续补翻"
+  },
+  "pageAutoUpdateStop": {
+    "message": "停止补翻"
+  },
   "extName": {
     "message": "无机翻译"
   },
+  "extStoreName": {
+    "message": "无机翻译 - AI 双语翻译 ｜网页翻译｜划词翻译｜段落翻译｜自定义术语库"
+  },
   "extDescription": {
-    "message": "让翻译更自然，没有机器味。"
+    "message": "100% 开源免费，配置自己的大模型 API 即可使用，无需登录注册。让翻译更自然，阅读更沉浸，没有机器味。"
   },
   "setupReady": {
     "message": "插件已就绪，可以开始开发。"
@@ -22,5 +34,2012 @@
   },
   "saveFailed": {
     "message": "语言设置保存失败，请重试。"
+  },
+  "modelSettings": {
+    "message": "翻译引擎"
+  },
+  "translationSettings": {
+    "message": "翻译语言"
+  },
+  "displaySettings": {
+    "message": "显示模式"
+  },
+  "backToHome": {
+    "message": "返回首页"
+  },
+  "popupNavigation": {
+    "message": "弹窗设置"
+  },
+  "settingsComingSoon": {
+    "message": "此项设置尚未接入。"
+  },
+  "modelNotConfigured": {
+    "message": "尚未配置模型"
+  },
+  "settingNotConfigured": {
+    "message": "待设置"
+  },
+  "globalPreferences": {
+    "message": "全局偏好"
+  },
+  "currentSite": {
+    "message": "当前网站"
+  },
+  "siteDisable": {
+    "message": "停用插件"
+  },
+  "siteRestore": {
+    "message": "启用插件"
+  },
+  "siteDisabled": {
+    "message": "此网站已停用"
+  },
+  "siteRestoreParents": {
+    "message": "启用翻译也会恢复 {hosts} 的翻译。"
+  },
+  "siteAutoTranslate": {
+    "message": "自动翻译"
+  },
+  "siteAutoTranslateHelpLabel": {
+    "message": "了解自动概览翻译"
+  },
+  "siteAutoTranslateHelp": {
+    "message": "非全文翻译，每次仅翻译导航、菜单、页面标题等非正文区域，适合快速浏览"
+  },
+  "siteFloating": {
+    "message": "显示悬浮图标"
+  },
+  "siteSelection": {
+    "message": "划词翻译"
+  },
+  "siteLoading": {
+    "message": "正在读取网站设置…"
+  },
+  "siteUnsupported": {
+    "message": "系统页面暂不支持划词及全文翻译。"
+  },
+  "siteLoadFailed": {
+    "message": "网站设置读取失败，请重试。"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "siteRuleScope": {
+    "message": "仅适用于当前域名，子域名分别保存。"
+  },
+  "siteRuleSaving": {
+    "message": "正在保存…"
+  },
+  "siteRuleSaved": {
+    "message": "已保存到本机，对应功能尚未接入。"
+  },
+  "siteRuleSaveFailed": {
+    "message": "保存失败，设置未更改，请重试。"
+  },
+  "translateCurrentPage": {
+    "message": "翻译全文"
+  },
+  "pageTranslationUnavailable": {
+    "message": "页面翻译尚未接入，暂时无法翻译。"
+  },
+  "siteFeaturesPending": {
+    "message": "开关设置可保存，对应翻译与悬浮功能尚未接入。"
+  },
+  "configureModelHint": {
+    "message": "点击选择模型与 API 密钥"
+  },
+  "modelUnconfiguredStatus": {
+    "message": "未配置"
+  },
+  "modelConfiguredStatus": {
+    "message": "已配置"
+  },
+  "modelLoading": {
+    "message": "正在读取模型配置…"
+  },
+  "modelLoadFailed": {
+    "message": "模型配置读取失败，请重试。"
+  },
+  "modelProviderLabel": {
+    "message": "翻译模型"
+  },
+  "modelGetKey": {
+    "message": "获取 Key"
+  },
+  "modelKeyPlaceholder": {
+    "message": "粘贴你的 API Key"
+  },
+  "modelShowKey": {
+    "message": "显示 API Key"
+  },
+  "modelHideKey": {
+    "message": "隐藏 API Key"
+  },
+  "modelPrivacy": {
+    "message": "API Key 保存在浏览器本地存储"
+  },
+  "modelSaving": {
+    "message": "正在保存…"
+  },
+  "modelSaveFailed": {
+    "message": "保存失败，当前输入尚未保存，请重试。"
+  },
+  "modelUnsaved": {
+    "message": "输入完成后将自动保存"
+  },
+  "modelSaved": {
+    "message": "已保存到本机"
+  },
+  "modelKeyMissing": {
+    "message": "尚未填写 API Key"
+  },
+  "modelTesting": {
+    "message": "正在检查模型是否可用…"
+  },
+  "modelTestSuccess": {
+    "message": "验证成功 · {duration}ms"
+  },
+  "modelTestError_auth": {
+    "message": "测试失败：API Key 无效，请检查后重试。"
+  },
+  "modelTestError_permission": {
+    "message": "测试失败：当前 Key 没有访问权限。"
+  },
+  "modelTestError_balance": {
+    "message": "测试失败：账户余额或额度不足。"
+  },
+  "modelTestError_rate_limit": {
+    "message": "测试失败：请求过于频繁，请稍后重试。"
+  },
+  "modelTestError_model": {
+    "message": "测试失败：当前模型不可用。"
+  },
+  "modelTestError_network": {
+    "message": "测试失败：无法连接服务，请检查网络。"
+  },
+  "modelTestError_timeout": {
+    "message": "测试失败：请求超时，请稍后重试。"
+  },
+  "modelTestError_invalid_response": {
+    "message": "测试失败：服务返回了无法识别的内容。"
+  },
+  "modelTestError_unknown": {
+    "message": "测试失败，请稍后重试。"
+  },
+  "modelTestCost": {
+    "message": "测试会调用所选模型，并产生少量费用。"
+  },
+  "modelTestButton": {
+    "message": "连通性测试"
+  },
+  "modelTestingButton": {
+    "message": "测试中…"
+  },
+  "moreSettings": {
+    "message": "更多设置"
+  },
+  "popupOpenSource": {
+    "message": "100% 开源"
+  },
+  "popupOpenSourceLabel": {
+    "message": "100% 开源，前往 GitHub 查看源码（在新标签页打开）"
+  },
+  "targetLanguage": {
+    "message": "目标语言"
+  },
+  "translationLanguage_af": {
+    "message": "南非荷兰语"
+  },
+  "translationLanguage_am": {
+    "message": "阿姆哈拉语"
+  },
+  "translationLanguage_ar": {
+    "message": "阿拉伯语"
+  },
+  "translationLanguage_as": {
+    "message": "阿萨姆语"
+  },
+  "translationLanguage_az": {
+    "message": "阿塞拜疆语"
+  },
+  "translationLanguage_be": {
+    "message": "白俄罗斯语"
+  },
+  "translationLanguage_ber_Latn": {
+    "message": "柏柏尔语（拉丁字母）"
+  },
+  "translationLanguage_ber_Tfng": {
+    "message": "柏柏尔语（提非纳字母）"
+  },
+  "translationLanguage_bg": {
+    "message": "保加利亚语"
+  },
+  "translationLanguage_bn": {
+    "message": "孟加拉语"
+  },
+  "translationLanguage_bo": {
+    "message": "藏语"
+  },
+  "translationLanguage_bs": {
+    "message": "波斯尼亚语"
+  },
+  "translationLanguage_ca": {
+    "message": "加泰罗尼亚语"
+  },
+  "translationLanguage_ceb": {
+    "message": "宿务语"
+  },
+  "translationLanguage_ckb": {
+    "message": "中库尔德语"
+  },
+  "translationLanguage_co": {
+    "message": "科西嘉语"
+  },
+  "translationLanguage_cs": {
+    "message": "捷克语"
+  },
+  "translationLanguage_cy": {
+    "message": "威尔士语"
+  },
+  "translationLanguage_da": {
+    "message": "丹麦语"
+  },
+  "translationLanguage_de": {
+    "message": "德语"
+  },
+  "translationLanguage_el": {
+    "message": "希腊语"
+  },
+  "translationLanguage_en": {
+    "message": "英语"
+  },
+  "translationLanguage_eo": {
+    "message": "世界语"
+  },
+  "translationLanguage_es": {
+    "message": "西班牙语"
+  },
+  "translationLanguage_et": {
+    "message": "爱沙尼亚语"
+  },
+  "translationLanguage_eu": {
+    "message": "巴斯克语"
+  },
+  "translationLanguage_fa": {
+    "message": "波斯语"
+  },
+  "translationLanguage_fi": {
+    "message": "芬兰语"
+  },
+  "translationLanguage_fil": {
+    "message": "菲律宾语"
+  },
+  "translationLanguage_fj": {
+    "message": "斐济语"
+  },
+  "translationLanguage_fr": {
+    "message": "法语"
+  },
+  "translationLanguage_fy": {
+    "message": "西弗里西亚语"
+  },
+  "translationLanguage_ga": {
+    "message": "爱尔兰语"
+  },
+  "translationLanguage_gd": {
+    "message": "苏格兰盖尔语"
+  },
+  "translationLanguage_gl": {
+    "message": "加利西亚语"
+  },
+  "translationLanguage_gu": {
+    "message": "古吉拉特语"
+  },
+  "translationLanguage_ha": {
+    "message": "豪萨语"
+  },
+  "translationLanguage_haw": {
+    "message": "夏威夷语"
+  },
+  "translationLanguage_he": {
+    "message": "希伯来语"
+  },
+  "translationLanguage_hi": {
+    "message": "印地语"
+  },
+  "translationLanguage_hmn": {
+    "message": "苗语"
+  },
+  "translationLanguage_hr": {
+    "message": "克罗地亚语"
+  },
+  "translationLanguage_ht": {
+    "message": "海地克里奥尔语"
+  },
+  "translationLanguage_hu": {
+    "message": "匈牙利语"
+  },
+  "translationLanguage_hy": {
+    "message": "亚美尼亚语"
+  },
+  "translationLanguage_id": {
+    "message": "印度尼西亚语"
+  },
+  "translationLanguage_ig": {
+    "message": "伊博语"
+  },
+  "translationLanguage_is": {
+    "message": "冰岛语"
+  },
+  "translationLanguage_it": {
+    "message": "意大利语"
+  },
+  "translationLanguage_ja": {
+    "message": "日语"
+  },
+  "translationLanguage_jv": {
+    "message": "爪哇语"
+  },
+  "translationLanguage_ka": {
+    "message": "格鲁吉亚语"
+  },
+  "translationLanguage_kk": {
+    "message": "哈萨克语"
+  },
+  "translationLanguage_km": {
+    "message": "高棉语"
+  },
+  "translationLanguage_kn": {
+    "message": "卡纳达语"
+  },
+  "translationLanguage_ko": {
+    "message": "韩语"
+  },
+  "translationLanguage_ku": {
+    "message": "库尔德语"
+  },
+  "translationLanguage_ky": {
+    "message": "柯尔克孜语"
+  },
+  "translationLanguage_la": {
+    "message": "拉丁语"
+  },
+  "translationLanguage_lb": {
+    "message": "卢森堡语"
+  },
+  "translationLanguage_lo": {
+    "message": "老挝语"
+  },
+  "translationLanguage_lt": {
+    "message": "立陶宛语"
+  },
+  "translationLanguage_lv": {
+    "message": "拉脱维亚语"
+  },
+  "translationLanguage_lzh": {
+    "message": "文言文"
+  },
+  "translationLanguage_mg": {
+    "message": "马拉加斯语"
+  },
+  "translationLanguage_mi": {
+    "message": "毛利语"
+  },
+  "translationLanguage_mk": {
+    "message": "马其顿语"
+  },
+  "translationLanguage_ml": {
+    "message": "马拉雅拉姆语"
+  },
+  "translationLanguage_mn": {
+    "message": "蒙古语"
+  },
+  "translationLanguage_mn_Mong": {
+    "message": "蒙古语（蒙古文）"
+  },
+  "translationLanguage_mr": {
+    "message": "马拉地语"
+  },
+  "translationLanguage_ms": {
+    "message": "马来语"
+  },
+  "translationLanguage_mt": {
+    "message": "马耳他语"
+  },
+  "translationLanguage_mww": {
+    "message": "白苗语"
+  },
+  "translationLanguage_my": {
+    "message": "缅甸语"
+  },
+  "translationLanguage_ne": {
+    "message": "尼泊尔语"
+  },
+  "translationLanguage_nl": {
+    "message": "荷兰语"
+  },
+  "translationLanguage_no": {
+    "message": "挪威语"
+  },
+  "translationLanguage_ny": {
+    "message": "齐切瓦语"
+  },
+  "translationLanguage_or": {
+    "message": "奥里亚语"
+  },
+  "translationLanguage_otq": {
+    "message": "克雷塔罗奥托米语"
+  },
+  "translationLanguage_pa": {
+    "message": "旁遮普语"
+  },
+  "translationLanguage_pl": {
+    "message": "波兰语"
+  },
+  "translationLanguage_ps": {
+    "message": "普什图语"
+  },
+  "translationLanguage_pt": {
+    "message": "葡萄牙语"
+  },
+  "translationLanguage_pt_BR": {
+    "message": "巴西葡萄牙语"
+  },
+  "translationLanguage_ro": {
+    "message": "罗马尼亚语"
+  },
+  "translationLanguage_ru": {
+    "message": "俄语"
+  },
+  "translationLanguage_sa": {
+    "message": "梵语"
+  },
+  "translationLanguage_sd": {
+    "message": "信德语"
+  },
+  "translationLanguage_si": {
+    "message": "僧伽罗语"
+  },
+  "translationLanguage_sk": {
+    "message": "斯洛伐克语"
+  },
+  "translationLanguage_sl": {
+    "message": "斯洛文尼亚语"
+  },
+  "translationLanguage_sm": {
+    "message": "萨摩亚语"
+  },
+  "translationLanguage_sn": {
+    "message": "绍纳语"
+  },
+  "translationLanguage_so": {
+    "message": "索马里语"
+  },
+  "translationLanguage_sq": {
+    "message": "阿尔巴尼亚语"
+  },
+  "translationLanguage_sr": {
+    "message": "塞尔维亚语"
+  },
+  "translationLanguage_sr_Cyrl": {
+    "message": "塞尔维亚语（西里尔文）"
+  },
+  "translationLanguage_sr_Latn": {
+    "message": "塞尔维亚语（拉丁文）"
+  },
+  "translationLanguage_st": {
+    "message": "南索托语"
+  },
+  "translationLanguage_su": {
+    "message": "巽他语"
+  },
+  "translationLanguage_sv": {
+    "message": "瑞典语"
+  },
+  "translationLanguage_sw": {
+    "message": "斯瓦希里语"
+  },
+  "translationLanguage_ta": {
+    "message": "泰米尔语"
+  },
+  "translationLanguage_te": {
+    "message": "泰卢固语"
+  },
+  "translationLanguage_tg": {
+    "message": "塔吉克语"
+  },
+  "translationLanguage_th": {
+    "message": "泰语"
+  },
+  "translationLanguage_ti": {
+    "message": "提格利尼亚语"
+  },
+  "translationLanguage_tlh": {
+    "message": "克林贡语"
+  },
+  "translationLanguage_to": {
+    "message": "汤加语"
+  },
+  "translationLanguage_tr": {
+    "message": "土耳其语"
+  },
+  "translationLanguage_ty": {
+    "message": "塔希提语"
+  },
+  "translationLanguage_ug": {
+    "message": "维吾尔语"
+  },
+  "translationLanguage_uk": {
+    "message": "乌克兰语"
+  },
+  "translationLanguage_ur": {
+    "message": "乌尔都语"
+  },
+  "translationLanguage_ur_Latn": {
+    "message": "乌尔都语（拉丁字母）"
+  },
+  "translationLanguage_uz": {
+    "message": "乌兹别克语"
+  },
+  "translationLanguage_vi": {
+    "message": "越南语"
+  },
+  "translationLanguage_xh": {
+    "message": "科萨语"
+  },
+  "translationLanguage_yi": {
+    "message": "意第绪语"
+  },
+  "translationLanguage_yo": {
+    "message": "约鲁巴语"
+  },
+  "translationLanguage_yua": {
+    "message": "尤卡坦玛雅语"
+  },
+  "translationLanguage_yue": {
+    "message": "粤语"
+  },
+  "translationLanguage_zh_CN": {
+    "message": "简体中文"
+  },
+  "translationLanguage_zh_HK": {
+    "message": "繁体中文（香港）"
+  },
+  "translationLanguage_zh_TW": {
+    "message": "繁体中文"
+  },
+  "translationLanguage_zu": {
+    "message": "祖鲁语"
+  },
+  "translationAutoDetect": {
+    "message": "自动检测"
+  },
+  "sourceLanguage": {
+    "message": "源语言"
+  },
+  "translationGlobal": {
+    "message": "全局"
+  },
+  "translationLanguageIntro": {
+    "message": "「目标语言」首次根据浏览器语言初始化"
+  },
+  "translationLanguageLoading": {
+    "message": "正在读取翻译语言…"
+  },
+  "translationLanguageLoadFailed": {
+    "message": "翻译语言读取失败，请重试。"
+  },
+  "translationSaving": {
+    "message": "正在保存偏好…"
+  },
+  "translationSaved": {
+    "message": "偏好已保存在本机。"
+  },
+  "translationSaveFailed": {
+    "message": "保存失败，语言设置未更改，请重试。"
+  },
+  "chooseSourceLanguage": {
+    "message": "选择源语言"
+  },
+  "chooseTargetLanguage": {
+    "message": "选择目标语言"
+  },
+  "languageSearchHint": {
+    "message": "可搜索中文名、英文名或语言代码。"
+  },
+  "languageSearchPlaceholder": {
+    "message": "搜索语言"
+  },
+  "languageSearchEmpty": {
+    "message": "未找到匹配的语言。"
+  },
+  "languageRecent": {
+    "message": "最近使用"
+  },
+  "languageCommon": {
+    "message": "常用语言"
+  },
+  "languageAll": {
+    "message": "全部语言"
+  },
+  "closeLanguagePicker": {
+    "message": "关闭语言选择"
+  },
+  "languageDetectionLoading": {
+    "message": "检测中…"
+  },
+  "detectedChinese": {
+    "message": "中文"
+  },
+  "languageDetectionUnknown": {
+    "message": "暂无法确定当前网页的主要语言，可手动选择。"
+  },
+  "languageDetectionUnsupported": {
+    "message": "当前浏览器不支持语言检测接口，可手动选择源语言。"
+  },
+  "languageDetectionFailed": {
+    "message": "未能检测当前网页语言，可手动选择。"
+  },
+  "languageDetectionPageLoading": {
+    "message": "加载中…"
+  },
+  "displayBilingual": {
+    "message": "双语对照"
+  },
+  "displayTranslationOnly": {
+    "message": "仅译文"
+  },
+  "displayLoading": {
+    "message": "正在读取显示偏好…"
+  },
+  "displayLoadFailed": {
+    "message": "显示偏好读取失败，请重试。"
+  },
+  "displaySaveFailed": {
+    "message": "保存失败，显示偏好未更改，请重试。"
+  },
+  "modelCustomName": {
+    "message": "自定义（OpenAI 兼容）"
+  },
+  "modelCustomShort": {
+    "message": "自定义"
+  },
+  "modelBaseUrlLabel": {
+    "message": "接口地址（Base URL）"
+  },
+  "modelBaseUrlPlaceholder": {
+    "message": "如 http://localhost:11434/v1"
+  },
+  "modelBaseUrlHint": {
+    "message": "支持本地 Ollama / LM Studio 或中转服务地址，通常以 /v1 结尾。"
+  },
+  "modelIdLabel": {
+    "message": "模型 ID"
+  },
+  "modelIdPlaceholder": {
+    "message": "如 qwen2.5:7b、gpt-4o"
+  },
+  "modelCustomKeyLabel": {
+    "message": "API Key（可选）"
+  },
+  "modelCustomKeyPlaceholder": {
+    "message": "无需认证时留空"
+  },
+  "modelCustomMissing": {
+    "message": "请填写有效的接口地址和模型 ID。"
+  },
+  "modelAddressHelpTitle": {
+    "message": "接口地址填写说明"
+  },
+  "modelAddressHelpClose": {
+    "message": "关闭接口地址说明"
+  },
+  "modelAddressHelpIntro": {
+    "message": "推荐填写 Base URL，结尾不要加斜杠。"
+  },
+  "modelAddressHelpBase": {
+    "message": "一、若填：基础地址（推荐）"
+  },
+  "modelAddressHelpAppend": {
+    "message": "请求时自动补全为"
+  },
+  "modelAddressHelpFull": {
+    "message": "二、若填：完整接口地址"
+  },
+  "modelAddressHelpKeep": {
+    "message": "直接使用，不重复追加路径。"
+  },
+  "modelAddressHelpVersion": {
+    "message": "不会自动补充 /v1，请按服务提供的地址填写。"
+  },
+  "modelTestError_config": {
+    "message": "接口地址或模型 ID 无效。HTTP 仅支持本机或局域网，公网地址请使用 HTTPS。"
+  },
+  "modelAddressExampleBase": {
+    "message": "http://localhost:11434/v1"
+  },
+  "modelAddressExampleExpanded": {
+    "message": "http://localhost:11434/v1/chat/completions"
+  },
+  "modelAddressExampleFull": {
+    "message": "https://example.com/v1/chat/completions"
+  },
+  "modelCustomPermissionError": {
+    "message": "测试失败：未获得该地址的访问权限，或服务拒绝访问。"
+  },
+  "modelTestError_https_required": {
+    "message": "公网接口请使用 HTTPS，本机或局域网可使用 HTTP"
+  },
+  "modelBalanceLoading": {
+    "message": "（查询中…）"
+  },
+  "modelBalanceFailed": {
+    "message": "（查询失败）"
+  },
+  "modelBalanceAmount": {
+    "message": "（余额 {amount}）"
+  },
+  "contextMenuTranslateSelection": {
+    "message": "翻译文本：“%s”"
+  },
+  "contextMenuTranslatePage": {
+    "message": "翻译全文为{target}"
+  },
+  "contextMenuTranslateCommand": {
+    "message": "翻译当前网页"
+  },
+  "contextMenuTranslationPending": {
+    "message": "翻译功能开发中"
+  },
+  "contextMenuUnsupportedPage": {
+    "message": "当前页面不支持翻译"
+  },
+  "pageScopeDebugDetection": {
+    "message": "检测详情"
+  },
+  "pageScopeDebugDetail": {
+    "message": "当前文本"
+  },
+  "pageScopeDebugLocate": {
+    "message": "定位网页"
+  },
+  "pageScopeDebugLocateContainer": {
+    "message": "定位容器"
+  },
+  "pageScopeDebugReason": {
+    "message": "具体原因"
+  },
+  "pageScopeDebugElement": {
+    "message": "命中元素"
+  },
+  "pageScopeDebugImpact": {
+    "message": "以上是当前双语回填规则的检查结果；已入队不代表一定能应用到网页。"
+  },
+  "pageScopeDebugStale": {
+    "message": "原文、结构或预览记录已失效，请重新点选网页文字。"
+  },
+  "pageScopeDebugTechnical": {
+    "message": "技术详情 / 模型输入"
+  },
+  "pageScopeDebugDepth": {
+    "message": "嵌套层级为 {actual}，超过上限 {limit}。"
+  },
+  "pageScopeDebugNodes": {
+    "message": "已检查 {actual} 个节点，超过上限 {limit}。"
+  },
+  "pageScopeDebugWrapper": {
+    "message": "命中元素不能作为纯文本包装处理；具体属性和布局见下方技术详情。"
+  },
+  "pageScopeDebugBreak": {
+    "message": "段落中包含换行元素 <br>，当前整段回填检查不接受此结构。"
+  },
+  "pageScopeDebugAncestor": {
+    "message": "文字位于受保护的链接、按钮、编辑区域或表格容器内；具体元素见下方。"
+  },
+  "pageScopeDebugFallback": {
+    "message": "此结果来自现有回填检查；可展开技术详情查看已有依据。"
+  },
+  "pageScopeDebugPosition": {
+    "message": "元素使用受限的定位方式，具体 position 值见技术详情。"
+  },
+  "pageScopeDebugParent": {
+    "message": "未找到可安全插入译文的位置，具体父容器布局见技术详情。"
+  },
+  "pageScopeDebugLink": {
+    "message": "文字位于链接容器 {element} 内。当前双语规则不在此容器内插入译文，以避免改变点击区域或排版。"
+  },
+  "pageScopeDebugButton": {
+    "message": "文字位于按钮或菜单控件 {element} 内，命中交互控件保护规则。"
+  },
+  "pageScopeDebugEditable": {
+    "message": "文字位于输入或可编辑容器 {element} 内，命中编辑区域保护规则。"
+  },
+  "pageScopeDebugTable": {
+    "message": "文字位于表格或网格容器 {element} 内，当前检查没有找到支持的单元格插入位置。"
+  },
+  "pageScopeDebugDisclosure": {
+    "message": "文字位于折叠控件 {element} 内，命中交互控件保护规则。"
+  },
+  "pageScopeDebugUnavailable": {
+    "message": "此段尚未形成批次，或预览记录已淘汰，请稍后重新点选。"
+  },
+  "pageScopePreviewTitle": {
+    "message": "翻译范围预览"
+  },
+  "pageScopePreviewClose": {
+    "message": "关闭"
+  },
+  "pageScopePreviewNavigation": {
+    "message": "导航"
+  },
+  "pageScopePreviewExcluded": {
+    "message": "排除"
+  },
+  "pageScopePreviewQueued": {
+    "message": "累计入队"
+  },
+  "pageScopePreviewViewport": {
+    "message": "当前屏"
+  },
+  "pageScopePreviewPrefetch": {
+    "message": "预取区"
+  },
+  "pagePillDrag": {
+    "message": "拖动调整位置 · 双击恢复默认"
+  },
+  "pagePillIdentifying": {
+    "message": "正在准备中"
+  },
+  "pagePillTranslating": {
+    "message": "正在翻译中"
+  },
+  "pagePillEnabled": {
+    "message": "滚动继续翻"
+  },
+  "pagePillStop": {
+    "message": "停止翻译"
+  },
+  "pagePillStopped": {
+    "message": "已停止翻译"
+  },
+  "pagePillOverviewTranslating": {
+    "message": "自动概览翻译中"
+  },
+  "pagePillOverviewComplete": {
+    "message": "概览翻译完成"
+  },
+  "pageSessionStarting": {
+    "message": "正在启动网页翻译…"
+  },
+  "pageSessionTranslating": {
+    "message": "正在翻译当前页"
+  },
+  "pageSessionWaiting": {
+    "message": "滚动以继续翻译"
+  },
+  "pageSessionFailed": {
+    "message": "翻译已暂停"
+  },
+  "pageSessionSettingsChanged": {
+    "message": "翻译设置已更改，请停止并重新开启。"
+  },
+  "pageSessionUnavailable": {
+    "message": "无法操作当前页面的翻译。"
+  },
+  "pageSessionProgress": {
+    "message": "已应用 {applied} 段 · 跳过 {skipped} 段"
+  },
+  "pageSessionResume": {
+    "message": "继续翻译"
+  },
+  "pageSessionRestoreShort": {
+    "message": "还原原文"
+  },
+  "pageSessionCancel": {
+    "message": "取消翻译"
+  },
+  "pageSessionShowOriginal": {
+    "message": "显示原文"
+  },
+  "pageScopeEligibilityPassed": {
+    "message": "通过正式翻译的回填前检查"
+  },
+  "pageScopeEligibilityBlocked": {
+    "message": "跳过双语回填"
+  },
+  "pageScopeEligibilitySourceCoverage": {
+    "message": "段落范围与容器中的文字不一致"
+  },
+  "pageScopeEligibilityPartialSource": {
+    "message": "只覆盖原段落的一部分"
+  },
+  "pageScopeEligibilityComplexContent": {
+    "message": "段落内部包含复杂结构"
+  },
+  "pageScopeEligibilityUnsupportedRoot": {
+    "message": "段落容器类型未支持"
+  },
+  "pageScopeEligibilityUnsafeAncestor": {
+    "message": "位于受保护的布局或交互容器内"
+  },
+  "pageScopeEligibilityRootLayout": {
+    "message": "段落自身的布局不支持回填"
+  },
+  "pageScopeEligibilityParentLayout": {
+    "message": "父容器的布局不支持回填"
+  },
+  "pageScopeRenderApply": {
+    "message": "应用到网页"
+  },
+  "pageScopeRenderRestore": {
+    "message": "恢复原文"
+  },
+  "pageScopeRenderPendingFragments": {
+    "message": "等待同段其他片段，暂时保留原文"
+  },
+  "pageScopeRenderApplied": {
+    "message": "已应用 {count} 段"
+  },
+  "pageScopeRenderRestored": {
+    "message": "已恢复原文"
+  },
+  "pageScopeRenderPreserved": {
+    "message": "已恢复原文，跳过 {count} 处已变化的节点"
+  },
+  "pageScopeRenderUnchanged": {
+    "message": "译文与原文相同"
+  },
+  "pageScopeRenderStale": {
+    "message": "原文或结构已变化"
+  },
+  "pageScopeRenderLayout": {
+    "message": "当前布局不适合安全回填"
+  },
+  "pageScopeRenderInlineOrder": {
+    "message": "行内内容无法安全原地替换"
+  },
+  "pageScopeTrialAction": {
+    "message": "试译此批（调用模型）"
+  },
+  "pageScopeTrialRunning": {
+    "message": "正在试译…"
+  },
+  "pageScopeTrialMoved": {
+    "message": "批次已移出当前屏或预览记录，请选择当前屏的新批次。"
+  },
+  "pageScopeTrialSummary": {
+    "message": "成功 {done}/{total} 段 · {duration} ms · {attempts} 次请求"
+  },
+  "pageScopeTrialMissing": {
+    "message": "未完成段落"
+  },
+  "pageScopeTrialUsage": {
+    "message": "实际用量 {tokens} Token"
+  },
+  "pageScopeTrialUsageUnavailable": {
+    "message": "服务未报告完整用量"
+  },
+  "pageScopeTrialPermission": {
+    "message": "无法访问此模型接口。"
+  },
+  "pageScopeTrialBalance": {
+    "message": "账户余额或额度不足。"
+  },
+  "pageScopeTrialRateLimit": {
+    "message": "请求过于频繁。"
+  },
+  "pageScopeTrialModel": {
+    "message": "当前模型不可用。"
+  },
+  "pageScopeTrialNetwork": {
+    "message": "无法连接模型服务。"
+  },
+  "pageScopeTrialTimeout": {
+    "message": "模型请求超时。"
+  },
+  "pageScopeTrialInvalid": {
+    "message": "部分或全部结果未通过校验。"
+  },
+  "pageScopeTrialRefused": {
+    "message": "模型拒绝翻译或服务过滤了内容。"
+  },
+  "pageScopeTrialUnknown": {
+    "message": "试译失败。"
+  },
+  "pageScopeBatchPreview": {
+    "message": "合批预览（查看哪些文本将一起提交翻译）"
+  },
+  "pageScopeBatchPending": {
+    "message": "等待合批"
+  },
+  "pageScopeBatchSegments": {
+    "message": "{count} 段"
+  },
+  "pageScopeBatchTokens": {
+    "message": "约 {count} Token"
+  },
+  "pageScopeBatchCountLimit": {
+    "message": "达到段数上限"
+  },
+  "pageScopeBatchBudgetLimit": {
+    "message": "达到预算上限"
+  },
+  "pageScopeBatchTimeout": {
+    "message": "等待到期"
+  },
+  "pageScopeSegmentOverBudget": {
+    "message": "单段超出合批预算"
+  },
+  "pageScopeSegmentQueued": {
+    "message": "已入队"
+  },
+  "pageScopeSegmentFiltered": {
+    "message": "已过滤"
+  },
+  "pageScopeSegmentPending": {
+    "message": "已发现，尚未入队"
+  },
+  "pageScopeSegmentScanning": {
+    "message": "正在查找段落"
+  },
+  "pageScopeSegmentAmbiguous": {
+    "message": "这里有多段文字，请直接点击要检查的文字"
+  },
+  "pageScopeSegmentMissing": {
+    "message": "此处没有关联段落"
+  },
+  "pageScopeSegmentIgnored": {
+    "message": "代码块或公式，已跳过"
+  },
+  "pageScopeSegmentNoText": {
+    "message": "没有可翻译文字"
+  },
+  "pageScopeSegmentAddress": {
+    "message": "单独的网址或邮箱地址"
+  },
+  "pageScopeSegmentChanged": {
+    "message": "网页内容已变化"
+  },
+  "pageScopePreviewInspect": {
+    "message": "检查网页文字"
+  },
+  "pageScopePreviewInspectHint": {
+    "message": "点选段落、标题或链接查看分类。按 Esc 退出检查。"
+  },
+  "pageScopePreviewExcludedByRule": {
+    "message": "命中排除规则"
+  },
+  "pageScopePreviewNotVisible": {
+    "message": "被网页样式隐藏"
+  },
+  "pageScopePreviewDomMode": {
+    "message": "DOM 检测"
+  },
+  "pageScopePreviewDomDefault": {
+    "message": "默认双语"
+  },
+  "pageScopePreviewDomTranslationOnly": {
+    "message": "仅译文"
+  },
+  "pageScopePreviewDomNoText": {
+    "message": "无可见文字"
+  },
+  "selectionTitle": {
+    "message": "划词翻译"
+  },
+  "selectionSource": {
+    "message": "原文"
+  },
+  "selectionTarget": {
+    "message": "译文"
+  },
+  "selectionCopySource": {
+    "message": "复制原文"
+  },
+  "selectionCopyTarget": {
+    "message": "复制译文"
+  },
+  "selectionPin": {
+    "message": "钉住弹窗"
+  },
+  "selectionUnpin": {
+    "message": "取消钉住"
+  },
+  "selectionClose": {
+    "message": "关闭划词翻译"
+  },
+  "selectionShowAll": {
+    "message": "显示全部"
+  },
+  "selectionCollapse": {
+    "message": "收起"
+  },
+  "selectionSpeechUnavailable": {
+    "message": "语音朗读暂未接入"
+  },
+  "selectionSpeechPlay": {
+    "message": "播放发音"
+  },
+  "selectionSpeechLoading": {
+    "message": "正在加载发音"
+  },
+  "selectionSpeechStop": {
+    "message": "停止播放"
+  },
+  "selectionSpeechFailed": {
+    "message": "发音播放失败"
+  },
+  "selectionCopied": {
+    "message": "已复制"
+  },
+  "selectionCopyFailed": {
+    "message": "复制失败，请选中文本后手动复制"
+  },
+  "selectionAi": {
+    "message": "AI"
+  },
+  "selectionMeaning": {
+    "message": "当前语境"
+  },
+  "selectionSentence": {
+    "message": "原句对照"
+  },
+  "selectionContextNote": {
+    "message": "结合网页语境翻译"
+  },
+  "selectionTranslating": {
+    "message": "正在翻译…"
+  },
+  "selectionTranslationFailed": {
+    "message": "翻译失败，请重试"
+  },
+  "translationAuthFailed": {
+    "message": "API Key 无效或未配置"
+  },
+  "selectionTranslationBalanceFailed": {
+    "message": "模型账户余额或额度不足"
+  },
+  "selectionTranslationRateLimited": {
+    "message": "请求过于频繁，请稍后重试"
+  },
+  "selectionTranslationTimeout": {
+    "message": "翻译请求超时，请重试"
+  },
+  "selectionTranslationTooLong": {
+    "message": "选中内容超过 5000 个字符，请缩小范围"
+  },
+  "selectionTranslationInvalidSelection": {
+    "message": "选中内容无法翻译"
+  },
+  "selectionTranslationPending": {
+    "message": "翻译功能暂未接入"
+  },
+  "selectionOpenFailed": {
+    "message": "无法打开划词翻译，请刷新网页后重试；当前网页或框架可能不允许扩展访问。"
+  },
+  "selectionNotifications": {
+    "message": "提示"
+  },
+  "paragraphStatusOn": {
+    "message": "段落翻译已开启 · 悬停正文触发"
+  },
+  "paragraphStatusOff": {
+    "message": "段落翻译已关闭"
+  },
+  "paragraphStatusPaused": {
+    "message": "全文翻译已开启，段落翻译停用"
+  },
+  "siteParagraphTranslation": {
+    "message": "段落翻译"
+  },
+  "paragraphFirstHint": {
+    "message": "点击单独翻译此段"
+  },
+  "dismissParagraphHint": {
+    "message": "关闭提示"
+  },
+  "paragraphTranslationLabel": {
+    "message": "段落翻译"
+  },
+  "paragraphTranslationLoading": {
+    "message": "正在翻译…"
+  },
+  "paragraphTranslationFailed": {
+    "message": "段落翻译失败。"
+  },
+  "paragraphTriggerLabel": {
+    "message": "翻译段落"
+  },
+  "selectionTriggerTranslate": {
+    "message": "译"
+  },
+  "optionsNavigation": {
+    "message": "设置导航"
+  },
+  "optionsOpenNavigation": {
+    "message": "打开设置导航"
+  },
+  "optionsCloseNavigation": {
+    "message": "关闭设置导航"
+  },
+  "moreSettingsOpenFailed": {
+    "message": "无法打开设置页，请重试。"
+  },
+  "optionsSitesTitle": {
+    "message": "网站规则"
+  },
+  "optionsSitesDescription": {
+    "message": "集中管理不同网站的翻译偏好。"
+  },
+  "optionsSitesSection": {
+    "message": "网站管理"
+  },
+  "optionsSitesType": {
+    "message": "按网站管理"
+  },
+  "optionsSitesEmptyTitle": {
+    "message": "每个网站，都有适合它的翻译方式"
+  },
+  "optionsSitesEmptyDescription": {
+    "message": "token 用完了，暂停开发…"
+  },
+  "optionsGlossaryTitle": {
+    "message": "术语库"
+  },
+  "optionsGlossaryDescription": {
+    "message": "AI 大模型已可以识别大部分常见术语，若没有碰到翻译出错，无需提前添加常用术语。"
+  },
+  "optionsGlossarySection": {
+    "message": "我的术语库"
+  },
+  "optionsGlossaryType": {
+    "message": "术语与词库管理"
+  },
+  "optionsGlossaryEmptyTitle": {
+    "message": "为准确的翻译，留一个专属空间"
+  },
+  "optionsGlossaryEmptyDescription": {
+    "message": "token 用完了，暂停开发…"
+  },
+  "optionsShortcutsTitle": {
+    "message": "快捷键"
+  },
+  "optionsShortcutsDescription": {
+    "message": "让常用翻译操作，触手可及。"
+  },
+  "optionsShortcutsSection": {
+    "message": "快捷操作"
+  },
+  "optionsShortcutsType": {
+    "message": "快捷键管理"
+  },
+  "optionsShortcutsEmptyTitle": {
+    "message": "让翻译，更顺手一些"
+  },
+  "optionsShortcutsEmptyDescription": {
+    "message": "token 用完了，暂停开发…"
+  },
+  "optionsInputTitle": {
+    "message": "输入框翻译"
+  },
+  "optionsInputDescription": {
+    "message": "用熟悉的语言书写，以想要的语言表达。"
+  },
+  "optionsInputSection": {
+    "message": "输入翻译偏好"
+  },
+  "optionsInputType": {
+    "message": "功能偏好"
+  },
+  "optionsInputEmptyTitle": {
+    "message": "从阅读，到表达"
+  },
+  "optionsInputEmptyDescription": {
+    "message": "token 用完了，暂停开发…"
+  },
+  "optionsCacheTitle": {
+    "message": "缓存管理"
+  },
+  "optionsCacheDescription": {
+    "message": "同域名、同上下文且内容哈希匹配时复用译文，减少模型请求，节省 Token。"
+  },
+  "optionsCacheSection": {
+    "message": "翻译缓存"
+  },
+  "optionsCacheType": {
+    "message": "本机数据管理"
+  },
+  "optionsCacheEmptyTitle": {
+    "message": "为日常翻译，整理一点空间"
+  },
+  "optionsCacheEmptyDescription": {
+    "message": "token 用完了，暂停开发…"
+  },
+  "glDefault": {
+    "message": "IT 术语库"
+  },
+  "glDefaultDescription": {
+    "message": "收录软件开发、AI 等领域的新术语和容易译错的词，由系统维护。"
+  },
+  "glSampleAi": {
+    "message": "人工智能"
+  },
+  "glSampleAiDescription": {
+    "message": "人工智能、机器学习与大模型领域的专业表达。"
+  },
+  "glSampleDev": {
+    "message": "软件开发"
+  },
+  "glSampleDevDescription": {
+    "message": "代码协作与软件工程常用术语。"
+  },
+  "glStatus": {
+    "message": "启用状态"
+  },
+  "glAllStatuses": {
+    "message": "全部状态"
+  },
+  "glEnabled": {
+    "message": "已启用"
+  },
+  "glDisabled": {
+    "message": "已停用"
+  },
+  "glTargetLanguage": {
+    "message": "目标语言"
+  },
+  "glAllLanguages": {
+    "message": "全部语言"
+  },
+  "glAllSites": {
+    "message": "所有网站"
+  },
+  "glBreadcrumb": {
+    "message": "术语库导航"
+  },
+  "glEnableLibrary": {
+    "message": "启用此术语库"
+  },
+  "glEditLibrary": {
+    "message": "编辑术语库"
+  },
+  "glAddTerm": {
+    "message": "添加术语"
+  },
+  "glNewLibrary": {
+    "message": "新建术语库"
+  },
+  "glReadonly": {
+    "message": "内置术语仅供查看，可启停，不支持修改或删除。"
+  },
+  "glDismiss": {
+    "message": "关闭提示"
+  },
+  "glTerms": {
+    "message": "术语列表"
+  },
+  "glSearchTerms": {
+    "message": "搜索术语或译文…"
+  },
+  "glSearchLibraries": {
+    "message": "搜索术语库…"
+  },
+  "glLibraryUnit": {
+    "message": "个术语库"
+  },
+  "glLibraryName": {
+    "message": "术语库名称"
+  },
+  "glSites": {
+    "message": "适用网站"
+  },
+  "glActions": {
+    "message": "操作"
+  },
+  "glTermUnit": {
+    "message": "条"
+  },
+  "glBuiltIn": {
+    "message": "内置"
+  },
+  "glDeleteLibrary": {
+    "message": "删除术语库"
+  },
+  "glNoLibraries": {
+    "message": "没有匹配的术语库。"
+  },
+  "glNumber": {
+    "message": "序号"
+  },
+  "glTerm": {
+    "message": "术语"
+  },
+  "glTranslation": {
+    "message": "译文"
+  },
+  "glEditTerm": {
+    "message": "编辑术语"
+  },
+  "glDeleteTerm": {
+    "message": "删除术语"
+  },
+  "glNoTerms": {
+    "message": "暂无术语"
+  },
+  "glTotal": {
+    "message": "共"
+  },
+  "glPerPage": {
+    "message": "每页"
+  },
+  "glPrevious": {
+    "message": "上一页"
+  },
+  "glNext": {
+    "message": "下一页"
+  },
+  "glClose": {
+    "message": "关闭"
+  },
+  "glNamePlaceholder": {
+    "message": "比如：人工智能"
+  },
+  "glName": {
+    "message": "名称"
+  },
+  "glNameHint": {
+    "message": "带上行业名称，让 AI 翻译更精准"
+  },
+  "glDescription": {
+    "message": "描述"
+  },
+  "glOptional": {
+    "message": "（选填）"
+  },
+  "glDescriptionPlaceholder": {
+    "message": "介绍这个术语库的内容或用途"
+  },
+  "glScope": {
+    "message": "适用范围"
+  },
+  "glSpecifiedSites": {
+    "message": "指定网站"
+  },
+  "glDomainHint": {
+    "message": "github.com 会包含全部子域名；developer.mozilla.org 仅对该域名生效。"
+  },
+  "glTermPlaceholder": {
+    "message": "例如：Token（区分大小写）"
+  },
+  "glTranslationPlaceholder": {
+    "message": "例如：词元"
+  },
+  "glLanguageHint": {
+    "message": "同一术语可为不同目标语言分别添加译法。"
+  },
+  "glCancel": {
+    "message": "取消"
+  },
+  "glSave": {
+    "message": "保存"
+  },
+  "glConfirmDelete": {
+    "message": "确认删除"
+  },
+  "glDeleteTermQuestion": {
+    "message": "确定删除术语"
+  },
+  "glDeleteLibraryQuestion": {
+    "message": "确定删除术语库"
+  },
+  "glQuestionEnd": {
+    "message": "吗？"
+  },
+  "glDeleteLibraryWarning": {
+    "message": "库内所有术语也将删除，无法撤销。"
+  },
+  "glNameRequired": {
+    "message": "请输入术语库名称。"
+  },
+  "glDomainRequired": {
+    "message": "请至少填写一个域名，每行一个。"
+  },
+  "glDomainInvalid": {
+    "message": "请填写完整域名，不含通配符、协议或路径。"
+  },
+  "glTermRequired": {
+    "message": "请填写术语、译文并选择目标语言。"
+  },
+  "glDuplicate": {
+    "message": "此库已有相同术语和目标语言的词条，请编辑已有词条。"
+  },
+  "glSaved": {
+    "message": "已保存"
+  },
+  "glDeleted": {
+    "message": "已删除"
+  },
+  "glDomainsPlaceholder": {
+    "message": "每行一个域名，例如：\ngithub.com\ndeveloper.mozilla.org"
+  },
+  "glPageUnit": {
+    "message": "条"
+  },
+  "toastNotifications": {
+    "message": "操作提示"
+  },
+  "glBuiltInTermLocked": {
+    "message": "内置词条，不可修改"
+  },
+  "glLoading": {
+    "message": "正在读取术语库…"
+  },
+  "glLoadFailed": {
+    "message": "无法读取术语库，请重试。"
+  },
+  "glPersistFailed": {
+    "message": "未能完成保存，请重试。"
+  },
+  "glDeleteFailed": {
+    "message": "未能删除，请重试。"
+  },
+  "glSaving": {
+    "message": "保存中…"
+  },
+  "glTermLimitReached": {
+    "message": "该术语库已达到 2000 条上限，请删除词条后再添加。"
+  },
+  "pageScopeDebugGuide": {
+    "message": "点击下方段落查看原文与原因，也可点选网页文字。"
+  },
+  "pageScopeDebugExitInspect": {
+    "message": "正在点选 · 退出"
+  },
+  "pageScopeDebugBelongs": {
+    "message": "所属批次 {batch}"
+  },
+  "pageScopeDebugBatchLabel": {
+    "message": "批次 {batch}"
+  },
+  "pageScopeDebugIdHint": {
+    "message": "p 是本次预览的文本编号，可能是标题或段落分片；b 是计划一起提交翻译的批次编号。"
+  },
+  "pageScopeDebugSourceElement": {
+    "message": "文本元素"
+  },
+  "pageScopeDebugMatchedElement": {
+    "message": "触发规则的容器"
+  },
+  "pageScopeDebugDisplayMode": {
+    "message": "显示方式"
+  },
+  "pageScopeDebugLayoutHint": {
+    "message": "以下为容器当前的布局资料，不代表每项属性都是跳过原因。"
+  },
+  "pageScopeDebugModelTitle": {
+    "message": "模型输入（核对提交文本）"
+  },
+  "pageScopeDebugModelHint": {
+    "message": "以下为待提交文本的预览；查看此内容不会发送请求，点击“试译此批”才会调用模型。"
+  },
+  "pageScopeDebugStructureTitle": {
+    "message": "结构与布局（排查跳过原因）"
+  },
+  "pageScopeDebugLinkReason": {
+    "message": "位于链接容器内"
+  },
+  "pageScopeDebugButtonReason": {
+    "message": "位于按钮或菜单控件内"
+  },
+  "pageScopeDebugEditableReason": {
+    "message": "位于输入或编辑区域内"
+  },
+  "pageScopeDebugTableReason": {
+    "message": "表格内未找到支持的插入位置"
+  },
+  "pageScopeDebugDisclosureReason": {
+    "message": "位于折叠控件内"
+  },
+  "cacheUnavailable": {
+    "message": "暂不可用"
+  },
+  "cacheLoadFailed": {
+    "message": "缓存信息读取失败，请重试。"
+  },
+  "cacheRetry": {
+    "message": "重试"
+  },
+  "cacheLoading": {
+    "message": "正在读取缓存信息…"
+  },
+  "cacheClearAll": {
+    "message": "清空翻译缓存"
+  },
+  "cacheEntries": {
+    "message": "{count} 条"
+  },
+  "cacheCount": {
+    "message": "缓存条数"
+  },
+  "cacheSizeEstimate": {
+    "message": "缓存大小（估算）"
+  },
+  "cacheCapacity": {
+    "message": "容量上限"
+  },
+  "cacheUsage": {
+    "message": "翻译缓存容量使用率"
+  },
+  "cacheExpiryHint": {
+    "message": "连续 30 天未使用的，将自动过期并清理"
+  },
+  "cacheSites": {
+    "message": "按网站管理"
+  },
+  "cacheRefresh": {
+    "message": "刷新"
+  },
+  "cacheWebsite": {
+    "message": "网站"
+  },
+  "cacheEstimatedSize": {
+    "message": "估算大小"
+  },
+  "cacheActions": {
+    "message": "操作"
+  },
+  "cacheClear": {
+    "message": "清理"
+  },
+  "cacheClearSiteLabel": {
+    "message": "清理 {site} 的翻译缓存"
+  },
+  "cacheEmpty": {
+    "message": "暂无翻译缓存，翻译网页后会显示在这里。"
+  },
+  "cacheSiteTotal": {
+    "message": "共 {count} 个网站"
+  },
+  "cacheOtherData": {
+    "message": "其他本机数据"
+  },
+  "cacheSettingsGlossary": {
+    "message": "设置与术语库"
+  },
+  "cacheLocalStorage": {
+    "message": "本地存储"
+  },
+  "cacheTemporaryData": {
+    "message": "临时运行数据"
+  },
+  "cacheSessionStorage": {
+    "message": "会话存储"
+  },
+  "cacheConfirmAllTitle": {
+    "message": "清空翻译缓存"
+  },
+  "cacheConfirmSiteTitle": {
+    "message": "清理网站缓存"
+  },
+  "cacheConfirmAll": {
+    "message": "确定清空所有网站的翻译缓存吗？清理后，再次翻译会产生模型调用费用。"
+  },
+  "cacheConfirmSite": {
+    "message": "确定清理 {site} 的翻译缓存？"
+  },
+  "cacheClearFailed": {
+    "message": "清理未完成，请重试。"
+  },
+  "cacheCancel": {
+    "message": "取消"
+  },
+  "cacheConfirm": {
+    "message": "确认清理"
+  },
+  "cacheClearing": {
+    "message": "正在清理…"
+  },
+  "cacheClearSuccess": {
+    "message": "翻译缓存已清理"
+  },
+  "cacheClearedRefreshFailed": {
+    "message": "翻译缓存已清理，信息刷新失败，请手动刷新。"
+  },
+  "inputTranslationEnable": {
+    "message": "启用输入框翻译"
+  },
+  "inputTranslationSource": {
+    "message": "输入语言"
+  },
+  "inputTranslationTarget": {
+    "message": "翻译为"
+  },
+  "inputTranslationTrigger": {
+    "message": "触发方式"
+  },
+  "inputTranslationTripleSpace": {
+    "message": "连续敲击三次空格键"
+  },
+  "inputTranslationSpace": {
+    "message": "空格键"
+  },
+  "inputTranslationModify": {
+    "message": "修改"
+  },
+  "inputTranslationTry": {
+    "message": "试一试"
+  },
+  "inputTranslationTrialHint": {
+    "message": "在下方连续敲击三次空格键，体验翻译效果。"
+  },
+  "inputTranslationCombinationHint": {
+    "message": "在下方按下 {shortcut}，体验翻译效果。"
+  },
+  "inputTranslationTrialInput": {
+    "message": "翻译体验输入框"
+  },
+  "inputTranslationExample": {
+    "message": "天青色等烟雨，而我在等你"
+  },
+  "inputTranslationFailed": {
+    "message": "输入框翻译失败"
+  },
+  "inputTranslationReplaced": {
+    "message": "已翻译为{language}"
+  },
+  "inputTranslationUndo": {
+    "message": "撤销"
+  },
+  "inputTranslationSaveFailed": {
+    "message": "输入框翻译设置保存失败"
+  },
+  "inputTranslationLoadFailed": {
+    "message": "输入框翻译设置加载失败"
+  },
+  "inputTranslationRetry": {
+    "message": "重试"
+  },
+  "inputTranslationLoading": {
+    "message": "正在翻译"
+  },
+  "inputTranslationTooLong": {
+    "message": "输入内容超过 500 字符"
+  },
+  "inputTranslationFirstHint": {
+    "message": "连按三次空格，将内容译成{language}"
+  },
+  "inputTranslationFirstHintShortcut": {
+    "message": "按下{shortcut}，将内容译成{language}"
+  },
+  "inputTranslationHintSettings": {
+    "message": "设置"
+  },
+  "inputTranslationHintGotIt": {
+    "message": "知道了"
+  },
+  "inputTranslationHintSpace": {
+    "message": "空格 × 3"
+  },
+  "pageActionWithShortcut": {
+    "message": "{action}（{shortcut}）"
+  },
+  "shortcutsCurrent": {
+    "message": "当前快捷键"
+  },
+  "shortcutsPageTranslation": {
+    "message": "全文翻译"
+  },
+  "shortcutsPageDescription": {
+    "message": "翻译当前网页的正文内容。"
+  },
+  "shortcutsInputDescription": {
+    "message": "在输入框内触发，翻译并替换当前内容。"
+  },
+  "shortcutsClose": {
+    "message": "关闭翻译弹窗"
+  },
+  "shortcutsCloseDescription": {
+    "message": "关闭划词翻译弹窗。"
+  },
+  "shortcutsFixed": {
+    "message": "固定按键"
+  },
+  "shortcutsUnassigned": {
+    "message": "未设置"
+  },
+  "shortcutsGoSettings": {
+    "message": "前往设置"
+  },
+  "shortcutsReadFailed": {
+    "message": "无法获取快捷键，请重试。"
+  },
+  "shortcutsPlatformFailed": {
+    "message": "无法识别当前系统，请重试。"
+  },
+  "shortcutsOpenFailed": {
+    "message": "无法打开快捷键设置，请在浏览器的扩展管理中打开“快捷键”。"
+  },
+  "shortcutsEditTitle": {
+    "message": "修改快捷键"
+  },
+  "shortcutsDismiss": {
+    "message": "关闭修改快捷键弹窗"
+  },
+  "shortcutsRecordLabel": {
+    "message": "按下新的组合快捷键"
+  },
+  "shortcutsPlaceholder": {
+    "message": "请按下快捷键"
+  },
+  "shortcutsRuleMac": {
+    "message": "使用 Control、Option、Command 中的至少一个键，可同时加上 Shift，再搭配字母或数字键。"
+  },
+  "shortcutsRuleWindows": {
+    "message": "使用 Ctrl、Alt 中的至少一个键，可同时加上 Shift，再搭配字母或数字键。"
+  },
+  "shortcutsShiftInvalid": {
+    "message": "Shift 不能单独搭配字母或数字，请加上上述主修饰键。"
+  },
+  "shortcutsCombinationInvalid": {
+    "message": "此组合不支持，请按下符合上述规则的快捷键。"
+  },
+  "shortcutsReset": {
+    "message": "恢复默认"
+  },
+  "shortcutsCancel": {
+    "message": "取消"
+  },
+  "shortcutsSave": {
+    "message": "保存"
+  },
+  "shortcutsSaving": {
+    "message": "保存中…"
+  },
+  "srStatus": {
+    "message": "网站状态"
+  },
+  "srTab_all": {
+    "message": "全部网站"
+  },
+  "srTab_enabled": {
+    "message": "生效中"
+  },
+  "srTab_disabled": {
+    "message": "已停用"
+  },
+  "srSearch": {
+    "message": "搜索网站域名"
+  },
+  "srFeature": {
+    "message": "筛选功能"
+  },
+  "srAllFeatures": {
+    "message": "全部功能"
+  },
+  "srFilter_all": {
+    "message": "全部状态"
+  },
+  "srFilter_on": {
+    "message": "已开启"
+  },
+  "srFilter_off": {
+    "message": "已关闭"
+  },
+  "srAdd": {
+    "message": "添加网站规则"
+  },
+  "srWebsite": {
+    "message": "网站"
+  },
+  "srActions": {
+    "message": "操作"
+  },
+  "srLoading": {
+    "message": "加载中…"
+  },
+  "srNoMatch": {
+    "message": "没有找到符合条件的网站"
+  },
+  "srEmpty": {
+    "message": "还没有网站规则"
+  },
+  "srClear": {
+    "message": "清除筛选"
+  },
+  "srCount": {
+    "message": "共"
+  },
+  "srOnlyConfigured": {
+    "message": "仅显示单独设置过的网站"
+  },
+  "srEdit": {
+    "message": "编辑网站规则"
+  },
+  "srSource": {
+    "message": "查看停用来源"
+  },
+  "srEnable": {
+    "message": "启用插件"
+  },
+  "srDisable": {
+    "message": "在该网站停用插件"
+  },
+  "srRemove": {
+    "message": "移除网站规则"
+  },
+  "srResumeHint": {
+    "message": "启用插件后，这些设置会继续生效"
+  },
+  "srStoppedAt": {
+    "message": "插件已在以下网站停用："
+  },
+  "srClose": {
+    "message": "关闭"
+  },
+  "srDomain": {
+    "message": "网站域名 / 网址"
+  },
+  "srPlaceholder": {
+    "message": "输入域名或粘贴网址"
+  },
+  "srDomainHint": {
+    "message": "粘贴完整网址后，会自动提取网站域名。"
+  },
+  "srDisableHint": {
+    "message": "停用后不再提供翻译，重新启用时保留这些设置。"
+  },
+  "srCancel": {
+    "message": "取消"
+  },
+  "srSave": {
+    "message": "保存"
+  },
+  "srConfirm": {
+    "message": "确认"
+  },
+  "srConfirmRemove": {
+    "message": "确认移除网站规则"
+  },
+  "srConfirmDisable": {
+    "message": "确认在该网站停用插件"
+  },
+  "srConfirmEnable": {
+    "message": "确认在该网站启用插件"
+  },
+  "srDefault": {
+    "message": "默认"
+  },
+  "srOn": {
+    "message": "开启"
+  },
+  "srOff": {
+    "message": "关闭"
+  },
+  "srLoadError": {
+    "message": "读取失败，请重试"
+  },
+  "srSaveError": {
+    "message": "保存未完成，请重试"
+  },
+  "srRetry": {
+    "message": "重试"
+  },
+  "srInvalid": {
+    "message": "请检查网站域名或网址是否正确。"
+  },
+  "srDuplicate": {
+    "message": "已添加该网站，请直接编辑。"
+  },
+  "srSaved": {
+    "message": "已保存"
+  },
+  "srRemoved": {
+    "message": "已移除网站规则"
+  },
+  "srDisableExample": {
+    "message": "也会停用相关网站，例如："
+  },
+  "srCountUnit": {
+    "message": "个网站"
   }
 }

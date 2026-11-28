@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "id": "ai",
+  "nameKey": "glSampleAi",
+  "descriptionKey": "glSampleAiDescription",
+  "enabledByDefault": true,
+  "domains": [
+    "*"
+  ],
+  "terms": [
+    {
+      "source": "Large language model",
+      "target": "大语言模型",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Token",
+      "target": "词元",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Prompt",
+      "target": "提示词",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Fine-tuning",
+      "target": "微调",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Inference",
+      "target": "推理",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Embedding",
+      "target": "嵌入",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Context window",
+      "target": "上下文窗口",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Hallucination",
+      "target": "幻觉",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Retrieval-augmented generation",
+      "target": "检索增强生成",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Transformer",
+      "target": "Transformer",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Attention",
+      "target": "注意力",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Agent",
+      "target": "智能体",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Multimodal",
+      "target": "多模态",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Reinforcement learning",
+      "target": "强化学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Alignment",
+      "target": "对齐",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Distillation",
+      "target": "蒸馏",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Quantization",
+      "target": "量化",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Pre-training",
+      "target": "预训练",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Chain of thought",
+      "target": "思维链",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Reasoning",
+      "target": "推理",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Benchmark",
+      "target": "基准测试",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Knowledge graph",
+      "target": "知识图谱",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Vector database",
+      "target": "向量数据库",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "System prompt",
+      "target": "系统提示词",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Few-shot learning",
+      "target": "少样本学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Zero-shot learning",
+      "target": "零样本学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Token",
+      "target": "トークン",
+      "targetLanguage": "ja"
+    },
+    {
+      "source": "Agent",
+      "target": "エージェント",
+      "targetLanguage": "ja"
+    },
+    {
+      "source": "Neural network",
+      "target": "神经网络",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Deep learning",
+      "target": "深度学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Training set",
+      "target": "训练集",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Validation set",
+      "target": "验证集",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Test set",
+      "target": "测试集",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Loss function",
+      "target": "损失函数",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Gradient descent",
+      "target": "梯度下降",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Backpropagation",
+      "target": "反向传播",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Epoch",
+      "target": "训练轮次",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Batch size",
+      "target": "批次大小",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Learning rate",
+      "target": "学习率",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Overfitting",
+      "target": "过拟合",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Underfitting",
+      "target": "欠拟合",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Dropout",
+      "target": "随机失活",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Regularization",
+      "target": "正则化",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Activation function",
+      "target": "激活函数",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Softmax",
+      "target": "Softmax",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Cross entropy",
+      "target": "交叉熵",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Optimizer",
+      "target": "优化器",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Checkpoint",
+      "target": "检查点",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Diffusion model",
+      "target": "扩散模型",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Autoencoder",
+      "target": "自编码器",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Encoder",
+      "target": "编码器",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Decoder",
+      "target": "解码器",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Latent space",
+      "target": "潜在空间",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Semantic search",
+      "target": "语义搜索",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Cosine similarity",
+      "target": "余弦相似度",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Temperature",
+      "target": "温度",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Top-p",
+      "target": "核采样",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Beam search",
+      "target": "束搜索",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Greedy decoding",
+      "target": "贪心解码",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Sampling",
+      "target": "采样",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Grounding",
+      "target": "依据对齐",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Tool calling",
+      "target": "工具调用",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Function calling",
+      "target": "函数调用",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Structured output",
+      "target": "结构化输出",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Model weights",
+      "target": "模型权重",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Parameter",
+      "target": "参数",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Hyperparameter",
+      "target": "超参数",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Supervised learning",
+      "target": "监督学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Unsupervised learning",
+      "target": "无监督学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Self-supervised learning",
+      "target": "自监督学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Transfer learning",
+      "target": "迁移学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Federated learning",
+      "target": "联邦学习",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Data augmentation",
+      "target": "数据增强",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Feature extraction",
+      "target": "特征提取",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Feature engineering",
+      "target": "特征工程",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Classification",
+      "target": "分类",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Regression",
+      "target": "回归",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Clustering",
+      "target": "聚类",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Anomaly detection",
+      "target": "异常检测",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Object detection",
+      "target": "目标检测",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Image segmentation",
+      "target": "图像分割",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Speech recognition",
+      "target": "语音识别",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Text-to-speech",
+      "target": "文本转语音",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Natural language processing",
+      "target": "自然语言处理",
+      "targetLanguage": "zh-CN"
+    }
+  ]
+}

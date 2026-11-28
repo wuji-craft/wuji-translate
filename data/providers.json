@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "revision": 3,
+  "providers": {
+    "deepseek": {
+      "name": "DeepSeek",
+      "displayName": "DeepSeek V4.1 Flash",
+      "protocol": "openai-chat",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "defaultModel": "deepseek-flash",
+      "helpUrl": "https://platform.deepseek.com/api_keys",
+      "requestDefaults": {
+        "thinking": {
+          "type": "disabled"
+        },
+        "temperature": 0
+      }
+    },
+    "openai": {
+      "name": "OpenAI",
+      "displayName": "GPT-4o mini",
+      "protocol": "openai-chat",
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "defaultModel": "gpt-4o-mini",
+      "helpUrl": "https://platform.openai.com/api-keys",
+      "requestDefaults": {
+        "temperature": 0
+      }
+    },
+    "zhipu": {
+      "name": "智谱",
+      "displayName": "GLM-4 Flash",
+      "protocol": "openai-chat",
+      "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+      "defaultModel": "glm-4-flash-250414",
+      "helpUrl": "https://bigmodel.cn/usercenter/proj-mgmt/apikeys",
+      "requestDefaults": {
+        "temperature": 0
+      }
+    },
+    "qwen": {
+      "name": "千问",
+      "displayName": "Qwen Flash",
+      "protocol": "openai-chat",
+      "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+      "defaultModel": "qwen-flash",
+      "helpUrl": "https://help.aliyun.com/zh/model-studio/get-api-key",
+      "requestDefaults": {
+        "enable_thinking": false,
+        "temperature": 0
+      }
+    },
+    "kimi": {
+      "name": "Kimi",
+      "displayName": "Kimi K2.6",
+      "protocol": "openai-chat",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "defaultModel": "kimi-k2.6",
+      "helpUrl": "https://platform.kimi.com/console/api-keys",
+      "requestDefaults": {
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    }
+  }
+}

@@ -2,13 +2,12 @@ import { ref, watchEffect } from 'vue';
 import { createI18n } from 'vue-i18n';
 import { browser } from 'wxt/browser';
 import { storage } from 'wxt/utils/storage';
-import en from '../public/_locales/en/messages.json';
-import zhCN from '../public/_locales/zh_CN/messages.json';
+import { loadLocaleResources, type LocaleResources } from './resources';
 
-// 新增语言时，在此注册资源和选项，业务组件无需添加语言判断。
+// 语言资源注册表
 export const languages = [
-  { code: 'en', labelKey: 'languageEnglish', messages: en },
-  { code: 'zh-CN', labelKey: 'languageChinese', messages: zhCN },
+  { code: 'en', labelKey: 'languageEnglish', resourcePath: '/_locales/en/messages.json' },
+  { code: 'zh-CN', labelKey: 'languageChinese', resourcePath: '/_locales/zh_CN/messages.json' },
 ] as const;
 
 type Locale = (typeof languages)[number]['code'];
@@ -30,25 +29,40 @@ function resolveLocale(preference: LanguagePreference): Locale {
   return (exact ?? base)?.code ?? 'en';
 }
 
-const messages = Object.fromEntries(languages.map((language) => [
-  language.code,
-  Object.fromEntries(Object.entries(language.messages).map(([key, value]) => [key, value.message])),
-]));
-
+// 挂载前填充文案
 export const i18n = createI18n({
   legacy: false,
   locale: resolveLocale('system'),
   fallbackLocale: 'en',
-  messages,
+  messages: {} as Record<Locale, Record<string, string>>,
 });
+
+async function loadMessages() {
+  registerMessages(await loadLocaleResources());
+}
+
+function registerMessages(resources: LocaleResources) {
+  for (const { code } of languages) {
+    i18n.global.setLocaleMessage(code, Object.fromEntries(
+      Object.entries(resources[code]).map(([key, value]) => [key, value.message]),
+    ));
+  }
+}
 
 function applyPreference(value: unknown) {
   languagePreference.value = isPreference(value) ? value : 'system';
   i18n.global.locale.value = resolveLocale(languagePreference.value);
 }
 
+// 网页内独立初始化
+export function initializeContentI18n(preference: unknown, resources?: LocaleResources) {
+  if (resources) registerMessages(resources);
+  applyPreference(preference);
+}
+
 export async function initializeI18n() {
-  // 即使存储暂不可用，界面仍能按浏览器语言打开。
+  await loadMessages();
+  // 读取失败时跟随浏览器
   try {
     applyPreference(await languageSetting.getValue());
   } catch (error) {

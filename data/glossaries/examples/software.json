@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "id": "dev",
+  "nameKey": "glSampleDev",
+  "descriptionKey": "glSampleDevDescription",
+  "enabledByDefault": true,
+  "domains": [
+    "github.com",
+    "stackoverflow.com"
+  ],
+  "terms": [
+    {
+      "source": "Repository",
+      "target": "仓库",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Commit",
+      "target": "提交",
+      "targetLanguage": "zh-CN"
+    },
+    {
+      "source": "Branch",
+      "target": "分支",
+      "targetLanguage": "zh-CN"
+    }
+  ]
+}

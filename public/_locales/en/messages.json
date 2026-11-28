@@ -1,15 +1,27 @@
 {
+  "pageAutoUpdatePaused": {
+    "message": "This page keeps changing. Automatic translation is paused to avoid additional API charges."
+  },
+  "pageAutoUpdateContinue": {
+    "message": "Continue auto-translation"
+  },
+  "pageAutoUpdateStop": {
+    "message": "Stop auto-translation"
+  },
   "extName": {
     "message": "Wuji Translate"
   },
+  "extStoreName": {
+    "message": "Wuji Translate - AI Bilingual Web Translator"
+  },
   "extDescription": {
-    "message": "Translation that feels natural."
+    "message": "100% free and open source. Use your own AI API. No sign-up or login. Natural translation for immersive reading."
   },
   "setupReady": {
     "message": "Your extension is ready for development."
   },
   "interfaceLanguage": {
-    "message": "Interface language"
+    "message": "Language"
   },
   "followBrowser": {
     "message": "Follow browser"
@@ -22,5 +34,2012 @@
   },
   "saveFailed": {
     "message": "Could not save the language. Please try again."
+  },
+  "modelSettings": {
+    "message": "Translation engine"
+  },
+  "translationSettings": {
+    "message": "Languages"
+  },
+  "displaySettings": {
+    "message": "Display mode"
+  },
+  "backToHome": {
+    "message": "Back to home"
+  },
+  "popupNavigation": {
+    "message": "Popup settings"
+  },
+  "settingsComingSoon": {
+    "message": "This setting is not available yet."
+  },
+  "modelNotConfigured": {
+    "message": "No model configured"
+  },
+  "settingNotConfigured": {
+    "message": "Not set"
+  },
+  "globalPreferences": {
+    "message": "Global preferences"
+  },
+  "currentSite": {
+    "message": "Current website"
+  },
+  "siteDisable": {
+    "message": "Disable extension"
+  },
+  "siteRestore": {
+    "message": "Enable extension"
+  },
+  "siteDisabled": {
+    "message": "This site is disabled"
+  },
+  "siteRestoreParents": {
+    "message": "Enabling translation also enables it on {hosts}."
+  },
+  "siteAutoTranslate": {
+    "message": "Auto-translate"
+  },
+  "siteAutoTranslateHelpLabel": {
+    "message": "About automatic overview translation"
+  },
+  "siteAutoTranslateHelp": {
+    "message": "Translates only navigation, menus, page titles, and other non-content areas for quick browsing."
+  },
+  "siteFloating": {
+    "message": "Show floating icon"
+  },
+  "siteSelection": {
+    "message": "Selection translation"
+  },
+  "siteLoading": {
+    "message": "Loading website settings…"
+  },
+  "siteUnsupported": {
+    "message": "System pages do not support selection or full-page translation."
+  },
+  "siteLoadFailed": {
+    "message": "Could not load website settings. Please retry."
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "siteRuleScope": {
+    "message": "Applies to this hostname only. Subdomains are saved separately."
+  },
+  "siteRuleSaving": {
+    "message": "Saving…"
+  },
+  "siteRuleSaved": {
+    "message": "Saved on this device. The feature is not available yet."
+  },
+  "siteRuleSaveFailed": {
+    "message": "Could not save. The setting is unchanged. Please retry."
+  },
+  "translateCurrentPage": {
+    "message": "Translate full page"
+  },
+  "pageTranslationUnavailable": {
+    "message": "Page translation is not available yet."
+  },
+  "siteFeaturesPending": {
+    "message": "Switch preferences are saved; translation and floating features are not available yet."
+  },
+  "configureModelHint": {
+    "message": "Choose a model and API key"
+  },
+  "modelUnconfiguredStatus": {
+    "message": "Not configured"
+  },
+  "modelConfiguredStatus": {
+    "message": "Configured"
+  },
+  "modelLoading": {
+    "message": "Loading model settings…"
+  },
+  "modelLoadFailed": {
+    "message": "Could not load model settings. Please retry."
+  },
+  "modelProviderLabel": {
+    "message": "Translation model"
+  },
+  "modelGetKey": {
+    "message": "Get Key"
+  },
+  "modelKeyPlaceholder": {
+    "message": "Paste your API Key"
+  },
+  "modelShowKey": {
+    "message": "Show API Key"
+  },
+  "modelHideKey": {
+    "message": "Hide API Key"
+  },
+  "modelPrivacy": {
+    "message": "API Key is stored in browser local storage"
+  },
+  "modelSaving": {
+    "message": "Saving…"
+  },
+  "modelSaveFailed": {
+    "message": "Could not save. The current input is not saved. Please retry."
+  },
+  "modelUnsaved": {
+    "message": "Your input will be saved when you finish"
+  },
+  "modelSaved": {
+    "message": "Saved on this device"
+  },
+  "modelKeyMissing": {
+    "message": "No API Key entered"
+  },
+  "modelTesting": {
+    "message": "Checking whether the model is available…"
+  },
+  "modelTestSuccess": {
+    "message": "Verified · {duration}ms"
+  },
+  "modelTestError_auth": {
+    "message": "Test failed: the API Key is invalid. Check it and retry."
+  },
+  "modelTestError_permission": {
+    "message": "Test failed: this API Key does not have access."
+  },
+  "modelTestError_balance": {
+    "message": "Test failed: the account has insufficient balance or quota."
+  },
+  "modelTestError_rate_limit": {
+    "message": "Test failed: too many requests. Please retry later."
+  },
+  "modelTestError_model": {
+    "message": "Test failed: this model is unavailable."
+  },
+  "modelTestError_network": {
+    "message": "Test failed: could not reach the service. Check your network."
+  },
+  "modelTestError_timeout": {
+    "message": "Test failed: the request timed out. Please retry later."
+  },
+  "modelTestError_invalid_response": {
+    "message": "Test failed: the service returned an unrecognized response."
+  },
+  "modelTestError_unknown": {
+    "message": "Test failed. Please retry later."
+  },
+  "modelTestCost": {
+    "message": "The test calls the selected model and may incur a small charge."
+  },
+  "modelTestButton": {
+    "message": "Test connection"
+  },
+  "modelTestingButton": {
+    "message": "Testing…"
+  },
+  "moreSettings": {
+    "message": "More settings"
+  },
+  "popupOpenSource": {
+    "message": "100% open source"
+  },
+  "popupOpenSourceLabel": {
+    "message": "100% open source. View source on GitHub (opens in a new tab)"
+  },
+  "targetLanguage": {
+    "message": "Target language"
+  },
+  "translationLanguage_af": {
+    "message": "Afrikaans"
+  },
+  "translationLanguage_am": {
+    "message": "Amharic"
+  },
+  "translationLanguage_ar": {
+    "message": "Arabic"
+  },
+  "translationLanguage_as": {
+    "message": "Assamese"
+  },
+  "translationLanguage_az": {
+    "message": "Azerbaijani"
+  },
+  "translationLanguage_be": {
+    "message": "Belarusian"
+  },
+  "translationLanguage_ber_Latn": {
+    "message": "Berber (Latin)"
+  },
+  "translationLanguage_ber_Tfng": {
+    "message": "Berber (Tifinagh)"
+  },
+  "translationLanguage_bg": {
+    "message": "Bulgarian"
+  },
+  "translationLanguage_bn": {
+    "message": "Bangla"
+  },
+  "translationLanguage_bo": {
+    "message": "Tibetan"
+  },
+  "translationLanguage_bs": {
+    "message": "Bosnian"
+  },
+  "translationLanguage_ca": {
+    "message": "Catalan"
+  },
+  "translationLanguage_ceb": {
+    "message": "Cebuano"
+  },
+  "translationLanguage_ckb": {
+    "message": "Central Kurdish"
+  },
+  "translationLanguage_co": {
+    "message": "Corsican"
+  },
+  "translationLanguage_cs": {
+    "message": "Czech"
+  },
+  "translationLanguage_cy": {
+    "message": "Welsh"
+  },
+  "translationLanguage_da": {
+    "message": "Danish"
+  },
+  "translationLanguage_de": {
+    "message": "German"
+  },
+  "translationLanguage_el": {
+    "message": "Greek"
+  },
+  "translationLanguage_en": {
+    "message": "English"
+  },
+  "translationLanguage_eo": {
+    "message": "Esperanto"
+  },
+  "translationLanguage_es": {
+    "message": "Spanish"
+  },
+  "translationLanguage_et": {
+    "message": "Estonian"
+  },
+  "translationLanguage_eu": {
+    "message": "Basque"
+  },
+  "translationLanguage_fa": {
+    "message": "Persian"
+  },
+  "translationLanguage_fi": {
+    "message": "Finnish"
+  },
+  "translationLanguage_fil": {
+    "message": "Filipino"
+  },
+  "translationLanguage_fj": {
+    "message": "Fijian"
+  },
+  "translationLanguage_fr": {
+    "message": "French"
+  },
+  "translationLanguage_fy": {
+    "message": "Western Frisian"
+  },
+  "translationLanguage_ga": {
+    "message": "Irish"
+  },
+  "translationLanguage_gd": {
+    "message": "Scottish Gaelic"
+  },
+  "translationLanguage_gl": {
+    "message": "Galician"
+  },
+  "translationLanguage_gu": {
+    "message": "Gujarati"
+  },
+  "translationLanguage_ha": {
+    "message": "Hausa"
+  },
+  "translationLanguage_haw": {
+    "message": "Hawaiian"
+  },
+  "translationLanguage_he": {
+    "message": "Hebrew"
+  },
+  "translationLanguage_hi": {
+    "message": "Hindi"
+  },
+  "translationLanguage_hmn": {
+    "message": "Hmong"
+  },
+  "translationLanguage_hr": {
+    "message": "Croatian"
+  },
+  "translationLanguage_ht": {
+    "message": "Haitian Creole"
+  },
+  "translationLanguage_hu": {
+    "message": "Hungarian"
+  },
+  "translationLanguage_hy": {
+    "message": "Armenian"
+  },
+  "translationLanguage_id": {
+    "message": "Indonesian"
+  },
+  "translationLanguage_ig": {
+    "message": "Igbo"
+  },
+  "translationLanguage_is": {
+    "message": "Icelandic"
+  },
+  "translationLanguage_it": {
+    "message": "Italian"
+  },
+  "translationLanguage_ja": {
+    "message": "Japanese"
+  },
+  "translationLanguage_jv": {
+    "message": "Javanese"
+  },
+  "translationLanguage_ka": {
+    "message": "Georgian"
+  },
+  "translationLanguage_kk": {
+    "message": "Kazakh"
+  },
+  "translationLanguage_km": {
+    "message": "Khmer"
+  },
+  "translationLanguage_kn": {
+    "message": "Kannada"
+  },
+  "translationLanguage_ko": {
+    "message": "Korean"
+  },
+  "translationLanguage_ku": {
+    "message": "Kurdish"
+  },
+  "translationLanguage_ky": {
+    "message": "Kyrgyz"
+  },
+  "translationLanguage_la": {
+    "message": "Latin"
+  },
+  "translationLanguage_lb": {
+    "message": "Luxembourgish"
+  },
+  "translationLanguage_lo": {
+    "message": "Lao"
+  },
+  "translationLanguage_lt": {
+    "message": "Lithuanian"
+  },
+  "translationLanguage_lv": {
+    "message": "Latvian"
+  },
+  "translationLanguage_lzh": {
+    "message": "Classical Chinese"
+  },
+  "translationLanguage_mg": {
+    "message": "Malagasy"
+  },
+  "translationLanguage_mi": {
+    "message": "Māori"
+  },
+  "translationLanguage_mk": {
+    "message": "Macedonian"
+  },
+  "translationLanguage_ml": {
+    "message": "Malayalam"
+  },
+  "translationLanguage_mn": {
+    "message": "Mongolian"
+  },
+  "translationLanguage_mn_Mong": {
+    "message": "Mongolian (Mongolian)"
+  },
+  "translationLanguage_mr": {
+    "message": "Marathi"
+  },
+  "translationLanguage_ms": {
+    "message": "Malay"
+  },
+  "translationLanguage_mt": {
+    "message": "Maltese"
+  },
+  "translationLanguage_mww": {
+    "message": "Hmong Daw"
+  },
+  "translationLanguage_my": {
+    "message": "Burmese"
+  },
+  "translationLanguage_ne": {
+    "message": "Nepali"
+  },
+  "translationLanguage_nl": {
+    "message": "Dutch"
+  },
+  "translationLanguage_no": {
+    "message": "Norwegian"
+  },
+  "translationLanguage_ny": {
+    "message": "Nyanja"
+  },
+  "translationLanguage_or": {
+    "message": "Odia"
+  },
+  "translationLanguage_otq": {
+    "message": "Querétaro Otomi"
+  },
+  "translationLanguage_pa": {
+    "message": "Punjabi"
+  },
+  "translationLanguage_pl": {
+    "message": "Polish"
+  },
+  "translationLanguage_ps": {
+    "message": "Pashto"
+  },
+  "translationLanguage_pt": {
+    "message": "Portuguese"
+  },
+  "translationLanguage_pt_BR": {
+    "message": "Brazilian Portuguese"
+  },
+  "translationLanguage_ro": {
+    "message": "Romanian"
+  },
+  "translationLanguage_ru": {
+    "message": "Russian"
+  },
+  "translationLanguage_sa": {
+    "message": "Sanskrit"
+  },
+  "translationLanguage_sd": {
+    "message": "Sindhi"
+  },
+  "translationLanguage_si": {
+    "message": "Sinhala"
+  },
+  "translationLanguage_sk": {
+    "message": "Slovak"
+  },
+  "translationLanguage_sl": {
+    "message": "Slovenian"
+  },
+  "translationLanguage_sm": {
+    "message": "Samoan"
+  },
+  "translationLanguage_sn": {
+    "message": "Shona"
+  },
+  "translationLanguage_so": {
+    "message": "Somali"
+  },
+  "translationLanguage_sq": {
+    "message": "Albanian"
+  },
+  "translationLanguage_sr": {
+    "message": "Serbian"
+  },
+  "translationLanguage_sr_Cyrl": {
+    "message": "Serbian (Cyrillic)"
+  },
+  "translationLanguage_sr_Latn": {
+    "message": "Serbian (Latin)"
+  },
+  "translationLanguage_st": {
+    "message": "Southern Sotho"
+  },
+  "translationLanguage_su": {
+    "message": "Sundanese"
+  },
+  "translationLanguage_sv": {
+    "message": "Swedish"
+  },
+  "translationLanguage_sw": {
+    "message": "Swahili"
+  },
+  "translationLanguage_ta": {
+    "message": "Tamil"
+  },
+  "translationLanguage_te": {
+    "message": "Telugu"
+  },
+  "translationLanguage_tg": {
+    "message": "Tajik"
+  },
+  "translationLanguage_th": {
+    "message": "Thai"
+  },
+  "translationLanguage_ti": {
+    "message": "Tigrinya"
+  },
+  "translationLanguage_tlh": {
+    "message": "Klingon"
+  },
+  "translationLanguage_to": {
+    "message": "Tongan"
+  },
+  "translationLanguage_tr": {
+    "message": "Turkish"
+  },
+  "translationLanguage_ty": {
+    "message": "Tahitian"
+  },
+  "translationLanguage_ug": {
+    "message": "Uyghur"
+  },
+  "translationLanguage_uk": {
+    "message": "Ukrainian"
+  },
+  "translationLanguage_ur": {
+    "message": "Urdu"
+  },
+  "translationLanguage_ur_Latn": {
+    "message": "Urdu (Latin)"
+  },
+  "translationLanguage_uz": {
+    "message": "Uzbek"
+  },
+  "translationLanguage_vi": {
+    "message": "Vietnamese"
+  },
+  "translationLanguage_xh": {
+    "message": "Xhosa"
+  },
+  "translationLanguage_yi": {
+    "message": "Yiddish"
+  },
+  "translationLanguage_yo": {
+    "message": "Yoruba"
+  },
+  "translationLanguage_yua": {
+    "message": "Yucatec Maya"
+  },
+  "translationLanguage_yue": {
+    "message": "Cantonese"
+  },
+  "translationLanguage_zh_CN": {
+    "message": "Simplified Chinese"
+  },
+  "translationLanguage_zh_HK": {
+    "message": "Traditional Chinese (Hong Kong)"
+  },
+  "translationLanguage_zh_TW": {
+    "message": "Traditional Chinese"
+  },
+  "translationLanguage_zu": {
+    "message": "Zulu"
+  },
+  "translationAutoDetect": {
+    "message": "Auto detect"
+  },
+  "sourceLanguage": {
+    "message": "Source language"
+  },
+  "translationGlobal": {
+    "message": "Global"
+  },
+  "translationLanguageIntro": {
+    "message": "The source defaults to auto detect. The target is initialized from your browser language, then saved independently."
+  },
+  "translationLanguageLoading": {
+    "message": "Loading translation languages…"
+  },
+  "translationLanguageLoadFailed": {
+    "message": "Could not load translation languages. Please retry."
+  },
+  "translationSaving": {
+    "message": "Saving preferences…"
+  },
+  "translationSaved": {
+    "message": "Preferences saved on this device."
+  },
+  "translationSaveFailed": {
+    "message": "Could not save. Language settings are unchanged. Please retry."
+  },
+  "chooseSourceLanguage": {
+    "message": "Choose source language"
+  },
+  "chooseTargetLanguage": {
+    "message": "Choose target language"
+  },
+  "languageSearchHint": {
+    "message": "Search by Chinese name, English name or language code."
+  },
+  "languageSearchPlaceholder": {
+    "message": "Search languages"
+  },
+  "languageSearchEmpty": {
+    "message": "No matching languages."
+  },
+  "languageRecent": {
+    "message": "Recently used"
+  },
+  "languageCommon": {
+    "message": "Common languages"
+  },
+  "languageAll": {
+    "message": "All languages"
+  },
+  "closeLanguagePicker": {
+    "message": "Close language picker"
+  },
+  "languageDetectionLoading": {
+    "message": "Detecting…"
+  },
+  "detectedChinese": {
+    "message": "Chinese"
+  },
+  "languageDetectionUnknown": {
+    "message": "The main language of this page could not be determined. Keep auto detect or select a language manually."
+  },
+  "languageDetectionUnsupported": {
+    "message": "This browser does not support this language detection API. You can select a source language manually."
+  },
+  "languageDetectionFailed": {
+    "message": "Could not detect the page language. Keep auto detect or select a language manually."
+  },
+  "languageDetectionPageLoading": {
+    "message": "Loading…"
+  },
+  "displayBilingual": {
+    "message": "Bilingual"
+  },
+  "displayTranslationOnly": {
+    "message": "Translated"
+  },
+  "displayLoading": {
+    "message": "Loading display preferences…"
+  },
+  "displayLoadFailed": {
+    "message": "Could not load display preferences. Please retry."
+  },
+  "displaySaveFailed": {
+    "message": "Could not save. The display preference is unchanged. Please retry."
+  },
+  "modelCustomName": {
+    "message": "Custom (OpenAI compatible)"
+  },
+  "modelCustomShort": {
+    "message": "Custom"
+  },
+  "modelBaseUrlLabel": {
+    "message": "Endpoint (Base URL)"
+  },
+  "modelBaseUrlPlaceholder": {
+    "message": "e.g. http://localhost:11434/v1"
+  },
+  "modelBaseUrlHint": {
+    "message": "Supports local Ollama / LM Studio or relay services. The address usually ends in /v1."
+  },
+  "modelIdLabel": {
+    "message": "Model ID"
+  },
+  "modelIdPlaceholder": {
+    "message": "e.g. qwen2.5:7b, gpt-4o"
+  },
+  "modelCustomKeyLabel": {
+    "message": "API Key (optional)"
+  },
+  "modelCustomKeyPlaceholder": {
+    "message": "Leave blank if authentication is not required"
+  },
+  "modelCustomMissing": {
+    "message": "Enter a valid endpoint and model ID."
+  },
+  "modelAddressHelpTitle": {
+    "message": "Endpoint address help"
+  },
+  "modelAddressHelpClose": {
+    "message": "Close endpoint address help"
+  },
+  "modelAddressHelpIntro": {
+    "message": "A Base URL is recommended, without a trailing slash."
+  },
+  "modelAddressHelpBase": {
+    "message": "1. If you enter a Base URL (recommended)"
+  },
+  "modelAddressHelpAppend": {
+    "message": "Automatically expanded to"
+  },
+  "modelAddressHelpFull": {
+    "message": "2. If you enter a full endpoint URL"
+  },
+  "modelAddressHelpKeep": {
+    "message": "Used directly without appending the path again."
+  },
+  "modelAddressHelpVersion": {
+    "message": "The /v1 prefix is not added automatically. Use the address provided by your service."
+  },
+  "modelTestError_config": {
+    "message": "Invalid endpoint or model ID. HTTP is only allowed for local or LAN addresses; use HTTPS for public services."
+  },
+  "modelAddressExampleBase": {
+    "message": "http://localhost:11434/v1"
+  },
+  "modelAddressExampleExpanded": {
+    "message": "http://localhost:11434/v1/chat/completions"
+  },
+  "modelAddressExampleFull": {
+    "message": "https://example.com/v1/chat/completions"
+  },
+  "modelCustomPermissionError": {
+    "message": "Test failed: access to this address was not granted, or the service denied access."
+  },
+  "modelTestError_https_required": {
+    "message": "Use HTTPS for public endpoints. HTTP is allowed for local or LAN addresses."
+  },
+  "modelBalanceLoading": {
+    "message": " (Checking…)"
+  },
+  "modelBalanceFailed": {
+    "message": " (Balance unavailable)"
+  },
+  "modelBalanceAmount": {
+    "message": " (Balance {amount})"
+  },
+  "contextMenuTranslateSelection": {
+    "message": "Translate text: “%s”"
+  },
+  "contextMenuTranslatePage": {
+    "message": "Translate full page to {target}"
+  },
+  "contextMenuTranslateCommand": {
+    "message": "Translate the current page"
+  },
+  "contextMenuTranslationPending": {
+    "message": "Translation is under development."
+  },
+  "contextMenuUnsupportedPage": {
+    "message": "Translation is unavailable on this page."
+  },
+  "pageScopeDebugDetection": {
+    "message": "Detection details"
+  },
+  "pageScopeDebugDetail": {
+    "message": "Selected text"
+  },
+  "pageScopeDebugLocate": {
+    "message": "Locate text"
+  },
+  "pageScopeDebugLocateContainer": {
+    "message": "Locate container"
+  },
+  "pageScopeDebugReason": {
+    "message": "Reason"
+  },
+  "pageScopeDebugElement": {
+    "message": "Matched element"
+  },
+  "pageScopeDebugImpact": {
+    "message": "This is the current bilingual placement check. Queued text may still be skipped when applying translations."
+  },
+  "pageScopeDebugStale": {
+    "message": "The source, structure, or preview record is no longer current. Select the text on the page again."
+  },
+  "pageScopeDebugTechnical": {
+    "message": "Technical details / model input"
+  },
+  "pageScopeDebugDepth": {
+    "message": "Nesting depth {actual} exceeds the limit of {limit}."
+  },
+  "pageScopeDebugNodes": {
+    "message": "Inspected {actual} nodes, exceeding the limit of {limit}."
+  },
+  "pageScopeDebugWrapper": {
+    "message": "The matched element cannot be treated as a plain text wrapper. Its attributes and layout are shown below."
+  },
+  "pageScopeDebugBreak": {
+    "message": "The segment contains a <br> element, which the current whole-segment placement check does not support."
+  },
+  "pageScopeDebugAncestor": {
+    "message": "The text is inside a protected link, button, editable area, or table container. See the matched element below."
+  },
+  "pageScopeDebugFallback": {
+    "message": "This result comes from the existing placement check. Expand technical details for the available evidence."
+  },
+  "pageScopeDebugPosition": {
+    "message": "The element uses a restricted positioning mode. See the position value in technical details."
+  },
+  "pageScopeDebugParent": {
+    "message": "No safe translation insertion point was found. See the parent layout in technical details."
+  },
+  "pageScopeDebugLink": {
+    "message": "The text is inside link container {element}. The current bilingual rule does not insert translations here to avoid changing the clickable area or layout."
+  },
+  "pageScopeDebugButton": {
+    "message": "The text is inside button or menu control {element}, triggering interactive-control protection."
+  },
+  "pageScopeDebugEditable": {
+    "message": "The text is inside input or editable container {element}, triggering editing-area protection."
+  },
+  "pageScopeDebugTable": {
+    "message": "The text is inside table or grid container {element}. This check found no supported cell insertion point."
+  },
+  "pageScopeDebugDisclosure": {
+    "message": "The text is inside disclosure control {element}, triggering interactive-control protection."
+  },
+  "pageScopeDebugUnavailable": {
+    "message": "This segment has not formed a batch, or its preview record has expired. Select it again later."
+  },
+  "pageScopePreviewTitle": {
+    "message": "Translation scope preview"
+  },
+  "pageScopePreviewClose": {
+    "message": "Close"
+  },
+  "pageScopePreviewNavigation": {
+    "message": "Navigation"
+  },
+  "pageScopePreviewExcluded": {
+    "message": "Excluded"
+  },
+  "pageScopePreviewQueued": {
+    "message": "Total queued"
+  },
+  "pageScopePreviewViewport": {
+    "message": "Viewport"
+  },
+  "pageScopePreviewPrefetch": {
+    "message": "Prefetch area"
+  },
+  "pagePillDrag": {
+    "message": "Drag to move · Double-click to reset"
+  },
+  "pagePillIdentifying": {
+    "message": "Preparing"
+  },
+  "pagePillTranslating": {
+    "message": "Translating"
+  },
+  "pagePillEnabled": {
+    "message": "Scroll on"
+  },
+  "pagePillStop": {
+    "message": "Stop translation"
+  },
+  "pagePillStopped": {
+    "message": "Translation stopped"
+  },
+  "pagePillOverviewTranslating": {
+    "message": "Translating overview…"
+  },
+  "pagePillOverviewComplete": {
+    "message": "Overview translated"
+  },
+  "pageSessionStarting": {
+    "message": "Starting page translation…"
+  },
+  "pageSessionTranslating": {
+    "message": "Translating this page"
+  },
+  "pageSessionWaiting": {
+    "message": "Scroll to continue translating"
+  },
+  "pageSessionFailed": {
+    "message": "Translation paused"
+  },
+  "pageSessionSettingsChanged": {
+    "message": "Translation settings changed. Stop and start again."
+  },
+  "pageSessionUnavailable": {
+    "message": "Could not control translation on this page."
+  },
+  "pageSessionProgress": {
+    "message": "Applied {applied} · skipped {skipped}"
+  },
+  "pageSessionResume": {
+    "message": "Resume"
+  },
+  "pageSessionRestoreShort": {
+    "message": "Show original"
+  },
+  "pageSessionCancel": {
+    "message": "Cancel translation"
+  },
+  "pageSessionShowOriginal": {
+    "message": "Show original"
+  },
+  "pageScopeEligibilityPassed": {
+    "message": "Passes the automatic translation preflight"
+  },
+  "pageScopeEligibilityBlocked": {
+    "message": "Bilingual placement skipped"
+  },
+  "pageScopeEligibilitySourceCoverage": {
+    "message": "Segment does not match the container text"
+  },
+  "pageScopeEligibilityPartialSource": {
+    "message": "Covers only part of the original paragraph"
+  },
+  "pageScopeEligibilityComplexContent": {
+    "message": "Paragraph contains a complex structure"
+  },
+  "pageScopeEligibilityUnsupportedRoot": {
+    "message": "Unsupported paragraph container"
+  },
+  "pageScopeEligibilityUnsafeAncestor": {
+    "message": "Inside a protected layout or interactive container"
+  },
+  "pageScopeEligibilityRootLayout": {
+    "message": "The paragraph layout does not support rendering"
+  },
+  "pageScopeEligibilityParentLayout": {
+    "message": "The parent layout does not support rendering"
+  },
+  "pageScopeRenderApply": {
+    "message": "Apply to page"
+  },
+  "pageScopeRenderRestore": {
+    "message": "Restore original"
+  },
+  "pageScopeRenderPendingFragments": {
+    "message": "Waiting for the remaining fragments of this paragraph; keeping the original text"
+  },
+  "pageScopeRenderApplied": {
+    "message": "Applied {count} segments"
+  },
+  "pageScopeRenderRestored": {
+    "message": "Original restored"
+  },
+  "pageScopeRenderPreserved": {
+    "message": "Original restored. Skipped {count} changed nodes."
+  },
+  "pageScopeRenderUnchanged": {
+    "message": "Translation matches the original"
+  },
+  "pageScopeRenderStale": {
+    "message": "Original text or structure changed"
+  },
+  "pageScopeRenderLayout": {
+    "message": "Layout cannot be updated safely"
+  },
+  "pageScopeRenderInlineOrder": {
+    "message": "Inline content cannot be replaced in place"
+  },
+  "pageScopeTrialAction": {
+    "message": "Translate this batch (calls model)"
+  },
+  "pageScopeTrialRunning": {
+    "message": "Translating…"
+  },
+  "pageScopeTrialMoved": {
+    "message": "This batch left the viewport or preview history. Choose a current batch."
+  },
+  "pageScopeTrialSummary": {
+    "message": "Translated {done}/{total} · {duration} ms · {attempts} requests"
+  },
+  "pageScopeTrialMissing": {
+    "message": "Unfinished segments"
+  },
+  "pageScopeTrialUsage": {
+    "message": "Actual usage {tokens} tokens"
+  },
+  "pageScopeTrialUsageUnavailable": {
+    "message": "Complete usage not reported"
+  },
+  "pageScopeTrialPermission": {
+    "message": "This model endpoint is not accessible."
+  },
+  "pageScopeTrialBalance": {
+    "message": "Insufficient balance or quota."
+  },
+  "pageScopeTrialRateLimit": {
+    "message": "Too many requests."
+  },
+  "pageScopeTrialModel": {
+    "message": "The selected model is unavailable."
+  },
+  "pageScopeTrialNetwork": {
+    "message": "Could not reach the model service."
+  },
+  "pageScopeTrialTimeout": {
+    "message": "The model request timed out."
+  },
+  "pageScopeTrialInvalid": {
+    "message": "Some or all results failed validation."
+  },
+  "pageScopeTrialRefused": {
+    "message": "The model refused or the service filtered the content."
+  },
+  "pageScopeTrialUnknown": {
+    "message": "Batch translation failed."
+  },
+  "pageScopeBatchPreview": {
+    "message": "Batch preview (text grouped for submission)"
+  },
+  "pageScopeBatchPending": {
+    "message": "Waiting to be batched"
+  },
+  "pageScopeBatchSegments": {
+    "message": "Segments {count}"
+  },
+  "pageScopeBatchTokens": {
+    "message": "About {count} tokens"
+  },
+  "pageScopeBatchCountLimit": {
+    "message": "Segment limit"
+  },
+  "pageScopeBatchBudgetLimit": {
+    "message": "Token budget"
+  },
+  "pageScopeBatchTimeout": {
+    "message": "Wait expired"
+  },
+  "pageScopeSegmentOverBudget": {
+    "message": "Segment exceeds the batch budget"
+  },
+  "pageScopeSegmentQueued": {
+    "message": "Queued"
+  },
+  "pageScopeSegmentFiltered": {
+    "message": "Filtered"
+  },
+  "pageScopeSegmentPending": {
+    "message": "Found, awaiting queue"
+  },
+  "pageScopeSegmentScanning": {
+    "message": "Finding segments"
+  },
+  "pageScopeSegmentAmbiguous": {
+    "message": "Multiple segments here. Click the text you want to inspect."
+  },
+  "pageScopeSegmentMissing": {
+    "message": "No segment at this location"
+  },
+  "pageScopeSegmentIgnored": {
+    "message": "Code block or formula skipped"
+  },
+  "pageScopeSegmentNoText": {
+    "message": "No translatable text"
+  },
+  "pageScopeSegmentAddress": {
+    "message": "Standalone URL or email address"
+  },
+  "pageScopeSegmentChanged": {
+    "message": "Page content changed"
+  },
+  "pageScopePreviewInspect": {
+    "message": "Inspect page text"
+  },
+  "pageScopePreviewInspectHint": {
+    "message": "Click a paragraph, heading or link to see its classification. Esc exits inspection."
+  },
+  "pageScopePreviewExcludedByRule": {
+    "message": "Matches an exclusion rule"
+  },
+  "pageScopePreviewNotVisible": {
+    "message": "Hidden by page styles"
+  },
+  "pageScopePreviewDomMode": {
+    "message": "DOM detection"
+  },
+  "pageScopePreviewDomDefault": {
+    "message": "Bilingual by default"
+  },
+  "pageScopePreviewDomTranslationOnly": {
+    "message": "Translation only"
+  },
+  "pageScopePreviewDomNoText": {
+    "message": "No visible text"
+  },
+  "selectionTitle": {
+    "message": "Selection translation"
+  },
+  "selectionSource": {
+    "message": "Original text"
+  },
+  "selectionTarget": {
+    "message": "Translation"
+  },
+  "selectionCopySource": {
+    "message": "Copy original text"
+  },
+  "selectionCopyTarget": {
+    "message": "Copy translation"
+  },
+  "selectionPin": {
+    "message": "Pin popup"
+  },
+  "selectionUnpin": {
+    "message": "Unpin popup"
+  },
+  "selectionClose": {
+    "message": "Close selection translation"
+  },
+  "selectionShowAll": {
+    "message": "Show all"
+  },
+  "selectionCollapse": {
+    "message": "Show less"
+  },
+  "selectionSpeechUnavailable": {
+    "message": "Speech playback is not available yet"
+  },
+  "selectionSpeechPlay": {
+    "message": "Play pronunciation"
+  },
+  "selectionSpeechLoading": {
+    "message": "Loading pronunciation"
+  },
+  "selectionSpeechStop": {
+    "message": "Stop playback"
+  },
+  "selectionSpeechFailed": {
+    "message": "Pronunciation playback failed"
+  },
+  "selectionCopied": {
+    "message": "Copied"
+  },
+  "selectionCopyFailed": {
+    "message": "Copy failed. Select the text and copy it manually."
+  },
+  "selectionAi": {
+    "message": "AI"
+  },
+  "selectionMeaning": {
+    "message": "In Context"
+  },
+  "selectionSentence": {
+    "message": "Sentence comparison"
+  },
+  "selectionContextNote": {
+    "message": "Translation with webpage context"
+  },
+  "selectionTranslating": {
+    "message": "Translating…"
+  },
+  "selectionTranslationFailed": {
+    "message": "Translation failed. Please retry."
+  },
+  "translationAuthFailed": {
+    "message": "API Key is invalid or missing"
+  },
+  "selectionTranslationBalanceFailed": {
+    "message": "The model account has insufficient balance or quota."
+  },
+  "selectionTranslationRateLimited": {
+    "message": "Too many requests. Please retry later."
+  },
+  "selectionTranslationTimeout": {
+    "message": "The translation request timed out. Please retry."
+  },
+  "selectionTranslationTooLong": {
+    "message": "The selection exceeds 5,000 characters. Select less text."
+  },
+  "selectionTranslationInvalidSelection": {
+    "message": "The selected content cannot be translated."
+  },
+  "selectionTranslationPending": {
+    "message": "Translation is not connected yet."
+  },
+  "selectionOpenFailed": {
+    "message": "Could not open selection translation. Reload the page and try again; this page or frame may not allow extensions."
+  },
+  "selectionNotifications": {
+    "message": "Notifications"
+  },
+  "paragraphStatusOn": {
+    "message": "Paragraph translation is on · Hover over text"
+  },
+  "paragraphStatusOff": {
+    "message": "Paragraph translation is off"
+  },
+  "paragraphStatusPaused": {
+    "message": "Full-page on · Paragraph paused"
+  },
+  "siteParagraphTranslation": {
+    "message": "Paragraph translation"
+  },
+  "paragraphFirstHint": {
+    "message": "Click to translate this paragraph"
+  },
+  "dismissParagraphHint": {
+    "message": "Dismiss tip"
+  },
+  "paragraphTranslationLabel": {
+    "message": "Paragraph translation"
+  },
+  "paragraphTranslationLoading": {
+    "message": "Translating…"
+  },
+  "paragraphTranslationFailed": {
+    "message": "Could not translate this paragraph."
+  },
+  "paragraphTriggerLabel": {
+    "message": "Translate"
+  },
+  "selectionTriggerTranslate": {
+    "message": "Tr"
+  },
+  "optionsNavigation": {
+    "message": "Settings navigation"
+  },
+  "optionsOpenNavigation": {
+    "message": "Open settings navigation"
+  },
+  "optionsCloseNavigation": {
+    "message": "Close settings navigation"
+  },
+  "moreSettingsOpenFailed": {
+    "message": "Unable to open settings. Please try again."
+  },
+  "optionsSitesTitle": {
+    "message": "Website rules"
+  },
+  "optionsSitesDescription": {
+    "message": "Manage translation preferences for different websites."
+  },
+  "optionsSitesSection": {
+    "message": "Websites"
+  },
+  "optionsSitesType": {
+    "message": "Website preferences"
+  },
+  "optionsSitesEmptyTitle": {
+    "message": "A translation experience for every website"
+  },
+  "optionsSitesEmptyDescription": {
+    "message": "Out of tokens. Development paused…"
+  },
+  "optionsGlossaryTitle": {
+    "message": "Glossary"
+  },
+  "optionsGlossaryDescription": {
+    "message": "AI models can already recognize most common terms. Unless you encounter a translation error, there is no need to add common terms in advance."
+  },
+  "optionsGlossarySection": {
+    "message": "My glossaries"
+  },
+  "optionsGlossaryType": {
+    "message": "Terms and glossaries"
+  },
+  "optionsGlossaryEmptyTitle": {
+    "message": "A dedicated space for precise translations"
+  },
+  "optionsGlossaryEmptyDescription": {
+    "message": "Out of tokens. Development paused…"
+  },
+  "optionsShortcutsTitle": {
+    "message": "Keyboard shortcuts"
+  },
+  "optionsShortcutsDescription": {
+    "message": "Keep frequently used translation actions within reach."
+  },
+  "optionsShortcutsSection": {
+    "message": "Quick actions"
+  },
+  "optionsShortcutsType": {
+    "message": "Shortcut management"
+  },
+  "optionsShortcutsEmptyTitle": {
+    "message": "Make translation feel effortless"
+  },
+  "optionsShortcutsEmptyDescription": {
+    "message": "Out of tokens. Development paused…"
+  },
+  "optionsInputTitle": {
+    "message": "Input translation"
+  },
+  "optionsInputDescription": {
+    "message": "Your words, in any language."
+  },
+  "optionsInputSection": {
+    "message": "Input translation preferences"
+  },
+  "optionsInputType": {
+    "message": "Feature preferences"
+  },
+  "optionsInputEmptyTitle": {
+    "message": "From reading to writing"
+  },
+  "optionsInputEmptyDescription": {
+    "message": "Out of tokens. Development paused…"
+  },
+  "optionsCacheTitle": {
+    "message": "Cache management"
+  },
+  "optionsCacheDescription": {
+    "message": "Reuse translations by domain, context, and content hash to save calls and tokens."
+  },
+  "optionsCacheSection": {
+    "message": "Translation cache"
+  },
+  "optionsCacheType": {
+    "message": "Local data management"
+  },
+  "optionsCacheEmptyTitle": {
+    "message": "Make room for everyday translation"
+  },
+  "optionsCacheEmptyDescription": {
+    "message": "Out of tokens. Development paused…"
+  },
+  "glDefault": {
+    "message": "IT glossary"
+  },
+  "glDefaultDescription": {
+    "message": "A system-maintained glossary of new and commonly mistranslated terms in software development, AI, and related fields."
+  },
+  "glSampleAi": {
+    "message": "Artificial intelligence"
+  },
+  "glSampleAiDescription": {
+    "message": "Terms for AI, machine learning and language models."
+  },
+  "glSampleDev": {
+    "message": "Software development"
+  },
+  "glSampleDevDescription": {
+    "message": "Terms for software engineering and collaboration."
+  },
+  "glStatus": {
+    "message": "Status"
+  },
+  "glAllStatuses": {
+    "message": "All statuses"
+  },
+  "glEnabled": {
+    "message": "Enabled"
+  },
+  "glDisabled": {
+    "message": "Disabled"
+  },
+  "glTargetLanguage": {
+    "message": "Target language"
+  },
+  "glAllLanguages": {
+    "message": "All languages"
+  },
+  "glAllSites": {
+    "message": "All websites"
+  },
+  "glBreadcrumb": {
+    "message": "Glossary navigation"
+  },
+  "glEnableLibrary": {
+    "message": "Enable this glossary"
+  },
+  "glEditLibrary": {
+    "message": "Edit glossary"
+  },
+  "glAddTerm": {
+    "message": "Add term"
+  },
+  "glNewLibrary": {
+    "message": "New glossary"
+  },
+  "glReadonly": {
+    "message": "Built-in terms are read-only. You can enable or disable this glossary."
+  },
+  "glDismiss": {
+    "message": "Dismiss notice"
+  },
+  "glTerms": {
+    "message": "Terms"
+  },
+  "glSearchTerms": {
+    "message": "Search terms or translations…"
+  },
+  "glSearchLibraries": {
+    "message": "Search glossaries…"
+  },
+  "glLibraryUnit": {
+    "message": "glossaries"
+  },
+  "glLibraryName": {
+    "message": "Glossary name"
+  },
+  "glSites": {
+    "message": "Websites"
+  },
+  "glActions": {
+    "message": "Actions"
+  },
+  "glTermUnit": {
+    "message": "terms"
+  },
+  "glBuiltIn": {
+    "message": "Built-in"
+  },
+  "glDeleteLibrary": {
+    "message": "Delete glossary"
+  },
+  "glNoLibraries": {
+    "message": "No matching glossaries."
+  },
+  "glNumber": {
+    "message": "No."
+  },
+  "glTerm": {
+    "message": "Term"
+  },
+  "glTranslation": {
+    "message": "Translation"
+  },
+  "glEditTerm": {
+    "message": "Edit term"
+  },
+  "glDeleteTerm": {
+    "message": "Delete term"
+  },
+  "glNoTerms": {
+    "message": "No terms to display. Add a term or adjust your filters."
+  },
+  "glTotal": {
+    "message": "Total:"
+  },
+  "glPerPage": {
+    "message": "Per page"
+  },
+  "glPrevious": {
+    "message": "Previous page"
+  },
+  "glNext": {
+    "message": "Next page"
+  },
+  "glClose": {
+    "message": "Close"
+  },
+  "glNamePlaceholder": {
+    "message": "E.g. Artificial intelligence"
+  },
+  "glName": {
+    "message": "Name"
+  },
+  "glNameHint": {
+    "message": "Include the field for more accurate AI translations."
+  },
+  "glDescription": {
+    "message": "Description"
+  },
+  "glOptional": {
+    "message": "(optional)"
+  },
+  "glDescriptionPlaceholder": {
+    "message": "Describe the content or purpose of this glossary"
+  },
+  "glScope": {
+    "message": "Website scope"
+  },
+  "glSpecifiedSites": {
+    "message": "Specific websites"
+  },
+  "glDomainHint": {
+    "message": "github.com includes all its subdomains; developer.mozilla.org applies only to that domain."
+  },
+  "glTermPlaceholder": {
+    "message": "e.g. Token (case-sensitive)"
+  },
+  "glTranslationPlaceholder": {
+    "message": "e.g. token"
+  },
+  "glLanguageHint": {
+    "message": "Add separate translations of the same term for different target languages."
+  },
+  "glCancel": {
+    "message": "Cancel"
+  },
+  "glSave": {
+    "message": "Save"
+  },
+  "glConfirmDelete": {
+    "message": "Confirm deletion"
+  },
+  "glDeleteTermQuestion": {
+    "message": "Delete term"
+  },
+  "glDeleteLibraryQuestion": {
+    "message": "Delete glossary"
+  },
+  "glQuestionEnd": {
+    "message": "?"
+  },
+  "glDeleteLibraryWarning": {
+    "message": "All terms will also be deleted. This cannot be undone."
+  },
+  "glNameRequired": {
+    "message": "Enter a glossary name."
+  },
+  "glDomainRequired": {
+    "message": "Enter at least one domain, one per line."
+  },
+  "glDomainInvalid": {
+    "message": "Enter complete domains without wildcards, protocols or paths."
+  },
+  "glTermRequired": {
+    "message": "Enter a term and translation, and select a target language."
+  },
+  "glDuplicate": {
+    "message": "A term with this spelling and target language already exists in this glossary. Edit the existing term."
+  },
+  "glSaved": {
+    "message": "Saved"
+  },
+  "glDeleted": {
+    "message": "Deleted"
+  },
+  "glDomainsPlaceholder": {
+    "message": "One domain per line, e.g.:\ngithub.com\ndeveloper.mozilla.org"
+  },
+  "glPageUnit": {
+    "message": "terms"
+  },
+  "toastNotifications": {
+    "message": "Notifications"
+  },
+  "glBuiltInTermLocked": {
+    "message": "Built-in term. Editing is not allowed."
+  },
+  "glLoading": {
+    "message": "Loading glossaries…"
+  },
+  "glLoadFailed": {
+    "message": "Could not load the glossary. Try again."
+  },
+  "glPersistFailed": {
+    "message": "Could not save the changes. Try again."
+  },
+  "glDeleteFailed": {
+    "message": "Could not delete the item. Try again."
+  },
+  "glSaving": {
+    "message": "Saving…"
+  },
+  "glTermLimitReached": {
+    "message": "This glossary has reached the 2,000-term limit. Delete a term before adding another."
+  },
+  "pageScopeDebugGuide": {
+    "message": "Select a segment below to see its source and diagnosis, or pick text on the page."
+  },
+  "pageScopeDebugExitInspect": {
+    "message": "Picking text · Exit"
+  },
+  "pageScopeDebugBelongs": {
+    "message": "Batch {batch}"
+  },
+  "pageScopeDebugBatchLabel": {
+    "message": "Batch {batch}"
+  },
+  "pageScopeDebugIdHint": {
+    "message": "p identifies text in this preview, including headings or paragraph fragments. b identifies a planned group of text to submit together."
+  },
+  "pageScopeDebugSourceElement": {
+    "message": "Text element"
+  },
+  "pageScopeDebugMatchedElement": {
+    "message": "Container triggering the rule"
+  },
+  "pageScopeDebugDisplayMode": {
+    "message": "Display mode"
+  },
+  "pageScopeDebugLayoutHint": {
+    "message": "These are the container’s current layout values. They are not all necessarily reasons for skipping."
+  },
+  "pageScopeDebugModelTitle": {
+    "message": "Model input (check submission text)"
+  },
+  "pageScopeDebugModelHint": {
+    "message": "This is a preview of text to submit. Viewing it sends no request; Trial batch calls the model."
+  },
+  "pageScopeDebugStructureTitle": {
+    "message": "Structure and layout (investigate skipped placement)"
+  },
+  "pageScopeDebugLinkReason": {
+    "message": "Inside a link container"
+  },
+  "pageScopeDebugButtonReason": {
+    "message": "Inside a button or menu control"
+  },
+  "pageScopeDebugEditableReason": {
+    "message": "Inside an input or editable area"
+  },
+  "pageScopeDebugTableReason": {
+    "message": "No supported table insertion point"
+  },
+  "pageScopeDebugDisclosureReason": {
+    "message": "Inside a disclosure control"
+  },
+  "cacheUnavailable": {
+    "message": "Unavailable"
+  },
+  "cacheLoadFailed": {
+    "message": "Could not load cache information. Please try again."
+  },
+  "cacheRetry": {
+    "message": "Retry"
+  },
+  "cacheLoading": {
+    "message": "Loading cache information…"
+  },
+  "cacheClearAll": {
+    "message": "Clear translation cache"
+  },
+  "cacheEntries": {
+    "message": "{count} entries"
+  },
+  "cacheCount": {
+    "message": "Cache entries"
+  },
+  "cacheSizeEstimate": {
+    "message": "Cache size (estimated)"
+  },
+  "cacheCapacity": {
+    "message": "Capacity limit"
+  },
+  "cacheUsage": {
+    "message": "Translation cache capacity usage"
+  },
+  "cacheExpiryHint": {
+    "message": "Entries unused for 30 consecutive days automatically expire and are removed."
+  },
+  "cacheSites": {
+    "message": "Manage by website"
+  },
+  "cacheRefresh": {
+    "message": "Refresh"
+  },
+  "cacheWebsite": {
+    "message": "Website"
+  },
+  "cacheEstimatedSize": {
+    "message": "Estimated size"
+  },
+  "cacheActions": {
+    "message": "Actions"
+  },
+  "cacheClear": {
+    "message": "Clear"
+  },
+  "cacheClearSiteLabel": {
+    "message": "Clear translation cache for {site}"
+  },
+  "cacheEmpty": {
+    "message": "No translation cache yet. Translate a page to see it here."
+  },
+  "cacheSiteTotal": {
+    "message": "Total websites: {count}"
+  },
+  "cacheOtherData": {
+    "message": "Other local data"
+  },
+  "cacheSettingsGlossary": {
+    "message": "Settings and glossaries"
+  },
+  "cacheLocalStorage": {
+    "message": "Local storage"
+  },
+  "cacheTemporaryData": {
+    "message": "Temporary runtime data"
+  },
+  "cacheSessionStorage": {
+    "message": "Session storage"
+  },
+  "cacheConfirmAllTitle": {
+    "message": "Clear translation cache"
+  },
+  "cacheConfirmSiteTitle": {
+    "message": "Clear website cache"
+  },
+  "cacheConfirmAll": {
+    "message": "Clear translation cache for all websites? Translating again will incur model API costs."
+  },
+  "cacheConfirmSite": {
+    "message": "Clear translation cache for {site}?"
+  },
+  "cacheClearFailed": {
+    "message": "Clearing did not complete. Please try again."
+  },
+  "cacheCancel": {
+    "message": "Cancel"
+  },
+  "cacheConfirm": {
+    "message": "Confirm clearing"
+  },
+  "cacheClearing": {
+    "message": "Clearing…"
+  },
+  "cacheClearSuccess": {
+    "message": "Translation cache cleared"
+  },
+  "cacheClearedRefreshFailed": {
+    "message": "Translation cache cleared, but information could not be refreshed. Please refresh manually."
+  },
+  "inputTranslationEnable": {
+    "message": "Enable input translation"
+  },
+  "inputTranslationSource": {
+    "message": "Input language"
+  },
+  "inputTranslationTarget": {
+    "message": "Translate to"
+  },
+  "inputTranslationTrigger": {
+    "message": "Trigger"
+  },
+  "inputTranslationTripleSpace": {
+    "message": "Press Space three times quickly"
+  },
+  "inputTranslationSpace": {
+    "message": "Space"
+  },
+  "inputTranslationModify": {
+    "message": "Modify"
+  },
+  "inputTranslationTry": {
+    "message": "Try it"
+  },
+  "inputTranslationTrialHint": {
+    "message": "Press Space three times quickly in the field below to try translation."
+  },
+  "inputTranslationCombinationHint": {
+    "message": "Press {shortcut} in the field below to try translation."
+  },
+  "inputTranslationTrialInput": {
+    "message": "Try input translation"
+  },
+  "inputTranslationExample": {
+    "message": "The sky is crying blue, as I wait for you"
+  },
+  "inputTranslationFailed": {
+    "message": "Input translation failed"
+  },
+  "inputTranslationReplaced": {
+    "message": "Translated to {language}"
+  },
+  "inputTranslationUndo": {
+    "message": "Undo"
+  },
+  "inputTranslationSaveFailed": {
+    "message": "Could not save input translation settings"
+  },
+  "inputTranslationLoadFailed": {
+    "message": "Could not load input translation settings"
+  },
+  "inputTranslationRetry": {
+    "message": "Retry"
+  },
+  "inputTranslationLoading": {
+    "message": "Translating"
+  },
+  "inputTranslationTooLong": {
+    "message": "Input exceeds 500 characters"
+  },
+  "inputTranslationFirstHint": {
+    "message": "Press Space three times to translate into {language}"
+  },
+  "inputTranslationFirstHintShortcut": {
+    "message": "Press {shortcut} to translate into {language}"
+  },
+  "inputTranslationHintSettings": {
+    "message": "Settings"
+  },
+  "inputTranslationHintGotIt": {
+    "message": "Got it"
+  },
+  "inputTranslationHintSpace": {
+    "message": "Space × 3"
+  },
+  "pageActionWithShortcut": {
+    "message": "{action} ({shortcut})"
+  },
+  "shortcutsCurrent": {
+    "message": "Current shortcuts"
+  },
+  "shortcutsPageTranslation": {
+    "message": "Full-page translation"
+  },
+  "shortcutsPageDescription": {
+    "message": "Translate the text of the current webpage."
+  },
+  "shortcutsInputDescription": {
+    "message": "Translate and replace the text in the current input field."
+  },
+  "shortcutsClose": {
+    "message": "Close translation popup"
+  },
+  "shortcutsCloseDescription": {
+    "message": "Close the selected-text translation popup."
+  },
+  "shortcutsFixed": {
+    "message": "Fixed key"
+  },
+  "shortcutsUnassigned": {
+    "message": "Not assigned"
+  },
+  "shortcutsGoSettings": {
+    "message": "Go to settings"
+  },
+  "shortcutsReadFailed": {
+    "message": "Unable to read the shortcut. Please try again."
+  },
+  "shortcutsPlatformFailed": {
+    "message": "Unable to detect your operating system. Please try again."
+  },
+  "shortcutsOpenFailed": {
+    "message": "Unable to open shortcut settings. Open Keyboard shortcuts from your browser’s extensions manager."
+  },
+  "shortcutsEditTitle": {
+    "message": "Edit shortcut"
+  },
+  "shortcutsDismiss": {
+    "message": "Close shortcut editor"
+  },
+  "shortcutsRecordLabel": {
+    "message": "Press a new key combination"
+  },
+  "shortcutsPlaceholder": {
+    "message": "Press a shortcut"
+  },
+  "shortcutsRuleMac": {
+    "message": "Use at least one of Control, Option or Command, optionally add Shift, then a letter or number key."
+  },
+  "shortcutsRuleWindows": {
+    "message": "Use at least one of Ctrl or Alt, optionally add Shift, then a letter or number key."
+  },
+  "shortcutsShiftInvalid": {
+    "message": "Shift alone with a letter or number is not supported. Include one of the primary modifiers above."
+  },
+  "shortcutsCombinationInvalid": {
+    "message": "This combination is not supported. Use a shortcut that follows the rules above."
+  },
+  "shortcutsReset": {
+    "message": "Restore default"
+  },
+  "shortcutsCancel": {
+    "message": "Cancel"
+  },
+  "shortcutsSave": {
+    "message": "Save"
+  },
+  "shortcutsSaving": {
+    "message": "Saving…"
+  },
+  "srStatus": {
+    "message": "Website status"
+  },
+  "srTab_all": {
+    "message": "All websites"
+  },
+  "srTab_enabled": {
+    "message": "Active"
+  },
+  "srTab_disabled": {
+    "message": "Disabled"
+  },
+  "srSearch": {
+    "message": "Search website domains"
+  },
+  "srFeature": {
+    "message": "Filter features"
+  },
+  "srAllFeatures": {
+    "message": "All features"
+  },
+  "srFilter_all": {
+    "message": "All states"
+  },
+  "srFilter_on": {
+    "message": "On"
+  },
+  "srFilter_off": {
+    "message": "Off"
+  },
+  "srAdd": {
+    "message": "Add website rule"
+  },
+  "srWebsite": {
+    "message": "Website"
+  },
+  "srActions": {
+    "message": "Actions"
+  },
+  "srLoading": {
+    "message": "Loading…"
+  },
+  "srNoMatch": {
+    "message": "No matching websites"
+  },
+  "srEmpty": {
+    "message": "No website rules yet"
+  },
+  "srClear": {
+    "message": "Clear filters"
+  },
+  "srCount": {
+    "message": "Total"
+  },
+  "srOnlyConfigured": {
+    "message": "Only websites with saved settings"
+  },
+  "srEdit": {
+    "message": "Edit website rule"
+  },
+  "srSource": {
+    "message": "View disabling rule"
+  },
+  "srEnable": {
+    "message": "Enable extension"
+  },
+  "srDisable": {
+    "message": "Disable extension on this website"
+  },
+  "srRemove": {
+    "message": "Remove website rule"
+  },
+  "srResumeHint": {
+    "message": "Saved settings take effect when enabled"
+  },
+  "srStoppedAt": {
+    "message": "Extension disabled on:"
+  },
+  "srClose": {
+    "message": "Close"
+  },
+  "srDomain": {
+    "message": "Website domain / URL"
+  },
+  "srPlaceholder": {
+    "message": "Enter a domain or paste a URL"
+  },
+  "srDomainHint": {
+    "message": "A full URL is automatically reduced to its domain."
+  },
+  "srDisableHint": {
+    "message": "Translation stops while disabled. Your settings are kept."
+  },
+  "srCancel": {
+    "message": "Cancel"
+  },
+  "srSave": {
+    "message": "Save"
+  },
+  "srConfirm": {
+    "message": "Confirm"
+  },
+  "srConfirmRemove": {
+    "message": "Confirm removal of website rule"
+  },
+  "srConfirmDisable": {
+    "message": "Disable extension on this website?"
+  },
+  "srConfirmEnable": {
+    "message": "Enable extension on this website?"
+  },
+  "srDefault": {
+    "message": "Default"
+  },
+  "srOn": {
+    "message": "On"
+  },
+  "srOff": {
+    "message": "Off"
+  },
+  "srLoadError": {
+    "message": "Could not load. Please retry."
+  },
+  "srSaveError": {
+    "message": "Save incomplete. Please retry."
+  },
+  "srRetry": {
+    "message": "Retry"
+  },
+  "srInvalid": {
+    "message": "Check the website domain or URL."
+  },
+  "srDuplicate": {
+    "message": "This website already exists. Edit its rule."
+  },
+  "srSaved": {
+    "message": "Saved"
+  },
+  "srRemoved": {
+    "message": "Website rule removed"
+  },
+  "srDisableExample": {
+    "message": "Related sites will also be disabled, for example:"
+  },
+  "srCountUnit": {
+    "message": "websites"
   }
 }

@@ -1,0 +1,46 @@
+[
+  {
+    "domains": ["en.wikipedia.org"],
+    "navigationSelectors": ["table.infobox.biography.vcard","#p-lang-btn-label"]
+  },
+  {
+    "domains": ["news.ycombinator.com"],
+    "navigationSelectors": [".pagetop:has(a[href='newest']):has(a[href='submit'])"],
+    "page": {
+      "includeSelectors": [".titleline > a"]
+    }
+  },
+  {
+    "domains": ["amazon.com"],
+    "navigationSelectors": [
+      "#navFooter .navFooterLinkCol",
+      "a.dcl-product-link .dcl-badge [data-component=\"dui-badge\"]"
+    ],
+    "exclude": []
+  },
+  {
+    "domains": ["youtube.com"],
+    "navigationSelectors": [
+      "ytd-watch-info-text #view-count yt-animated-rolling-number + yt-formatted-string",
+      "ytd-watch-info-text #date-text yt-animated-rolling-number + yt-formatted-string",
+      "ytd-comments-header-renderer h2#count > yt-formatted-string > span:last-of-type"
+    ],
+    "exclude": [
+      "ytd-comment-view-model #published-time-text"
+    ]
+  },
+  {
+    "domains": ["x.com"],
+    "paragraphSelectors": [
+      "[data-testid=\"tweetText\"]",
+      "div[dir=\"auto\"][lang].text-lead.whitespace-pre-wrap"
+    ]
+  },
+  {
+    "domains": ["github.com"],
+    "exclude": [
+      "[aria-labelledby=\"folders-and-files\"] a[href*=\"/tree/\"]",
+      "[aria-labelledby=\"folders-and-files\"] a[href*=\"/blob/\"]"
+    ]
+  }
+]

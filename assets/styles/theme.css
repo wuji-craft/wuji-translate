@@ -1,0 +1,44 @@
+/* 扩展共用主题 */
+:root {
+  --color-background: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-surface-hover: #eeefed;
+  /* 主文字与主按钮色 */
+  --color-text: #202124;
+  --color-text-secondary: #62666d;
+  --color-border: #e3e4e7;
+  --color-input-border: #858990;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #36383c;
+  /* 提示与预览色 */
+  --color-highlight: #fff4cc;
+  --color-danger: #b42318;
+  --color-success: #276744;
+  --color-success-soft: #dcfce7;
+  --color-focus: #202124;
+  --font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  /* 字体元素 */
+  --font-size-small: 12px;
+  --font-size-form: 13px;
+  --font-size-body: 14px;
+  --font-size-title: 16px;
+  --font-size-action: 16px;
+  --line-height-small: 18px;
+  --line-height-form: 1.3;
+  --line-height-body: 21px;
+  --line-height-option: 20px;
+  --line-height-title: 24px;
+  --line-height-action: 48px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --space-small: 8px;
+  --space-medium: 12px;
+  --space-large: 16px;
+  --space-page: 20px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  /* 最小触摸高度 */
+  --control-height: 44px;
+  --icon-size: 20px;
+}

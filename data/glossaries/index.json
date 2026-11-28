@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "revision": 2,
+  "glossaries": [
+    {
+      "id": "default",
+      "kind": "builtin",
+      "revision": 1,
+      "path": "builtin.json"
+    },
+    {
+      "id": "ai",
+      "kind": "example",
+      "revision": 1,
+      "path": "examples/ai.json"
+    },
+    {
+      "id": "dev",
+      "kind": "example",
+      "revision": 1,
+      "path": "examples/software.json"
+    }
+  ]
+}
