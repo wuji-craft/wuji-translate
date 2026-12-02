@@ -36,6 +36,7 @@ You can also [build and load it from source](#install-from-source).
 - **On-demand paragraph translation**. When enabled, hover over a paragraph and click the translation button that appears to see the translation next to the original. When reading long articles or technical docs, translate only the part you're stuck on, saving time and tokens.
 - **Selection translation**. Select a word, phrase, or sentence and click the button that appears to get a translation or definition based on the page context, with text-to-speech pronunciation.
 - **Input box translation**. When writing a comment, issue, or email, write in your native language first, then press Space three times in a row or use a custom shortcut to replace it with the target language.
+- **Bilingual video subtitles**. Translate existing video captions and display the original and translation in sync with playback. Switch between bilingual, translation-only, and original-only modes, adjust font size and subtitle style, and drag subtitles to reposition them.
 - **Custom glossary**. Set fixed translations for product names, abbreviations, or technical terms, for example always translating "pull request" as "合并请求". Matching terms are automatically passed to the model, helping long texts stay consistent.
 - **Multilingual support**. Translate between 120+ languages with automatic source-language detection. The extension interface is available in Simplified Chinese and English.
 
@@ -74,7 +75,7 @@ On Firefox 140 or later, open `about:debugging#/runtime/this-firefox`, click "Lo
 ### Project Structure
 
 - `entrypoints/`: extension popup, settings page, background script, and content scripts.
-- `features/`: feature modules, including full-page translation, paragraph translation, selection, input box translation, glossary, site rules, shortcuts, and cache.
+- `features/`: feature modules, including full-page translation, paragraph translation, selection, input box translation, video subtitle translation, glossary, site rules, shortcuts, and cache.
 - `services/`: model requests, settings storage, glossary matching, and translation cache.
 - `shared/`: types, language catalog, and utilities shared across modules.
 - `data/`: built-in model provider configuration and glossary data.
