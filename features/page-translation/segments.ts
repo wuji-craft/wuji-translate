@@ -54,6 +54,7 @@ export interface SegmentInline {
   element: Element;
   parent: Element | null;
   href: string | null;
+  ornament?: boolean;
 }
 
 export interface TranslationSegment {
@@ -249,11 +250,11 @@ export function* discoverSegments(
             || (display === 'block' && node.parentElement?.matches(inlineContentSelector)
               && ['inline-flex', 'inline-grid', 'inline flex', 'inline grid']
                 .includes(view.getComputedStyle(node.parentElement).display)));
-          if ((!inlineDisplays.has(display) && !inlineProse) || scope.isBoundary(node) || node.matches(controlBoundarySelector)) {
+          if (role !== 'ornament' && ((!inlineDisplays.has(display) && !inlineProse) || scope.isBoundary(node) || node.matches(controlBoundarySelector))) {
             yield flush({ at: offset, probe: [] });
             boundaries.push(node);
           }
-          if (role === 'atom') {
+          if (role === 'atom' || role === 'ornament') {
             if (!includeText || includeText(node)) yield* append(node, 1);
             else yield flush({ at: offset, probe: [] });
             descend = false;
@@ -301,7 +302,7 @@ export function extractSegment(candidate: SegmentCandidate, id: string, scope: S
 
   function rememberInline(element: Element): number {
     const index = inline.size + 1;
-    inline.set(index, { element, parent: element.parentElement, href: element.getAttribute('href') });
+    inline.set(index, { element, parent: element.parentElement, href: element.getAttribute('href'), ornament: classifyElement(element) === 'ornament' });
     return index;
   }
   const open: Element[] = [];
@@ -317,9 +318,10 @@ export function extractSegment(candidate: SegmentCandidate, id: string, scope: S
       return { reason: 'contentChanged' };
     }
     const protectedNode = node instanceof Element;
+    const ornament = protectedNode && classifyElement(node) === 'ornament';
     const ancestors: Element[] = [];
     for (let parent = node.parentElement; parent; parent = parent.parentElement) {
-      if (parent.matches(inlineContentSelector)) ancestors.push(parent);
+      if (!ornament && parent.matches(inlineContentSelector)) ancestors.push(parent);
       if (parent === root) break;
     }
     ancestors.reverse();
@@ -342,7 +344,7 @@ export function extractSegment(candidate: SegmentCandidate, id: string, scope: S
       const index = rememberInline(node);
       parts.push(`[${index}/]`);
       const value = node.textContent ?? '';
-      original.push(node.localName === 'br' ? '\n' : value);
+      original.push(node.localName === 'br' ? '\n' : inline.get(index)?.ornament ? '' : value);
       sources.push({ node, parent: node.parentElement, value, start: 0, whole: true, slot });
       slot++;
     } else {

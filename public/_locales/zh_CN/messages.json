@@ -2041,5 +2041,128 @@
   },
   "srCountUnit": {
     "message": "个网站"
+  },
+  "subtitleTitle": {
+    "message": "无机翻译 · 视频字幕"
+  },
+  "subtitleReady": {
+    "message": "点击 w 开启字幕翻译"
+  },
+  "subtitleAcquiring": {
+    "message": "正在获取原字幕…"
+  },
+  "subtitleTranslating": {
+    "message": "正在翻译字幕…"
+  },
+  "subtitleDisplay": {
+    "message": "显示模式"
+  },
+  "subtitleBilingual": {
+    "message": "双语"
+  },
+  "subtitleTranslation": {
+    "message": "仅译文"
+  },
+  "subtitleOriginal": {
+    "message": "仅原文"
+  },
+  "subtitleLanguage": {
+    "message": "字幕语言"
+  },
+  "subtitleUnknown": {
+    "message": "原字幕"
+  },
+  "subtitleTarget": {
+    "message": "目标语言"
+  },
+  "subtitleFont": {
+    "message": "字号"
+  },
+  "subtitleReset": {
+    "message": "重置位置"
+  },
+  "subtitleContext": {
+    "message": "已注入标题上下文"
+  },
+  "subtitleNoContext": {
+    "message": "未获取标题上下文"
+  },
+  "subtitleCached": {
+    "message": "缓存命中 {count} 条"
+  },
+  "subtitleModelRateLimit": {
+    "message": "模型限流，请稍后重试"
+  },
+  "subtitleSourceRateLimit": {
+    "message": "字幕来源限流，请稍后重试"
+  },
+  "subtitleAuth": {
+    "message": "请先在扩展设置中配置可用的模型与 API Key"
+  },
+  "subtitleBudget": {
+    "message": "字幕超出单批预算，无法翻译此批次"
+  },
+  "subtitleTimeout": {
+    "message": "翻译超时，请稍后重试"
+  },
+  "subtitleFailed": {
+    "message": "翻译失败，已保留原字幕"
+  },
+  "subtitleSameLanguage": {
+    "message": "原字幕与目标语言相同，已跳过翻译"
+  },
+  "subtitleNeedsCC": {
+    "message": "暂未获取字幕，请开启播放器原生 CC 后重试"
+  },
+  "subtitleUnavailable": {
+    "message": "当前视频暂无可用字幕"
+  },
+  "subtitleDisabled": {
+    "message": "当前网站已停用翻译"
+  },
+  "subtitleFullscreenUnsupported": {
+    "message": "当前播放模式无法叠加字幕，已恢复原生字幕"
+  },
+  "subtitleActive": {
+    "message": "已接管原生字幕，可拖动调整位置"
+  },
+  "subtitleAutomatic": {
+    "message": "自动"
+  },
+  "subtitleAcquireFailed": {
+    "message": "字幕加载失败，请稍后重试"
+  },
+  "subtitleSourceTrack": {
+    "message": "原字幕轨道"
+  },
+  "subtitleNoTrack": {
+    "message": "当前视频暂无可用字幕"
+  },
+  "subtitleNoResponse": {
+    "message": "字幕加载超时，请稍后重试"
+  },
+  "subtitleSourceRequestFailed": {
+    "message": "字幕加载失败，请稍后重试"
+  },
+  "subtitleSourceEmpty": {
+    "message": "未获取到字幕内容"
+  },
+  "subtitleParseFailed": {
+    "message": "字幕格式暂不支持"
+  },
+  "subtitleSourceTooLarge": {
+    "message": "字幕文件过大，暂不支持"
+  },
+  "subtitleBackdropPill": {
+    "message": "轻底"
+  },
+  "subtitleBackdropOutline": {
+    "message": "无底"
+  },
+  "subtitleFontIncrease": {
+    "message": "增大字号"
+  },
+  "subtitleFontDecrease": {
+    "message": "减小字号"
   }
 }

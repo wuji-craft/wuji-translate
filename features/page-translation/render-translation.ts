@@ -4,7 +4,7 @@ import type { DisplayMode } from '@/shared/settings.types';
 import { readSourceTypography } from '@/utils/source-typography';
 import type { SegmentInline, SegmentSource, TranslationSegment } from './segments';
 import { readLiveValues } from './live-timer';
-import { classifyElement, cloneableInlineSelector, createVisibilityCheck } from './content-policy';
+import { afterInlineAttachments, atomicContentSelector, classifyElement, cloneableInlineSelector, createVisibilityCheck, inlineDisplays } from './content-policy';
 
 export type ApplySkipReason = 'unchanged' | 'stale' | 'layout' | 'inlineOrder';
 
@@ -27,11 +27,6 @@ interface Placement {
   style: CSSStyleDeclaration;
   mode: 'inline' | 'block' | 'break';
   originalParagraph?: Element;
-}
-
-interface LineRange {
-  first: ChildNode;
-  before: ChildNode | null;
 }
 
 interface TextChange {
@@ -104,69 +99,86 @@ function stillMatches(segment: TranslationSegment): boolean {
       && root.contains(node) && (node instanceof Text
         ? (whole ? node.data : node.data.slice(start, start + value.length)) === value
         : node.textContent === value))
-    && [...inline.values()].every(({ element, parent, href }) => element.isConnected
-      && root.contains(element) && element.parentElement === parent && element.getAttribute('href') === href);
+    && [...inline.values()].every(({ element, parent, href, ornament }) => element.isConnected
+      && root.contains(element) && element.parentElement === parent && element.getAttribute('href') === href
+      && (!ornament || classifyElement(element) === 'ornament'));
 }
 
-function checkCoverage(
-  target: Element, sources: readonly SegmentSource[], body: boolean, line?: LineRange,
-  isExcluded?: (element: Element) => boolean,
+// 只核对已提取范围
+function checkSourcesValid(
+  target: Element, sources: readonly SegmentSource[], isExcluded?: (element: Element) => boolean,
 ): PageSegmentBlock | undefined {
   const isVisible = createVisibilityCheck(target.ownerDocument);
-  if (!isVisible(target) || isExcluded?.(target)) return { reason: 'stale' };
-  if (sources.some(source => !source.whole || !target.contains(source.node))) return { reason: 'partialSource', evidence: { element: target } };
-  const owned = new Set(sources.map(source => source.node));
-  const actual: (Text | Element)[] = [];
+  if (!target.isConnected || !isVisible(target) || isExcluded?.(target)) return { reason: 'stale' };
+  if (!sources.length || sources.some(source => !source.whole || !target.contains(source.node))) {
+    return { reason: 'partialSource', evidence: { element: target } };
+  }
+  for (const { node } of sources) {
+    const element = node instanceof Element ? node : node.parentElement;
+    if (!element || !isVisible(element) || isExcluded?.(element) || classifyElement(element) === 'prune') {
+      return { reason: 'stale', evidence: { element: element ?? target } };
+    }
+    for (let ancestor: Element | null = element; ancestor; ancestor = ancestor.parentElement) {
+      if (isExcluded?.(ancestor) || (node instanceof Text && ancestor.matches(atomicContentSelector))) {
+        return { reason: 'stale', evidence: { element: ancestor } };
+      }
+      if (ancestor === target) break;
+    }
+  }
+  const owned = new Set<Node>(sources.map(source => source.node));
+  const last = sources.at(-1)!.node;
+  let node: Node | null = sources[0]!.node;
+  let index = 0;
   let visited = 0;
+  while (node) {
+    if (++visited > 1500) return { reason: 'complexContent', evidence: { element: target, condition: 'nodes', actual: visited, limit: 1500 } };
+    let descend = true;
+    if (owned.has(node)) {
+      if (node !== sources[index++]?.node) return { reason: 'sourceCoverage', evidence: { element: target } };
+      if (node === last) return index === sources.length ? undefined : { reason: 'sourceCoverage', evidence: { element: target } };
+      descend = false;
+    } else if (node instanceof Text) {
+      if (node.data.trim()) return { reason: 'sourceCoverage', evidence: { element: node.parentElement ?? target } };
+    } else if (node instanceof Element) {
+      const role = classifyElement(node);
+      const style = node.ownerDocument.defaultView?.getComputedStyle(node);
+      const floating = style && ['absolute', 'fixed'].includes(style.position);
+      if (role === 'prune' || isExcluded?.(node) || floating) descend = false;
+      else if (role === 'boundary' || role === 'atom' || role === 'ornament') {
+        return { reason: 'sourceCoverage', evidence: { element: node } };
+      }
+    }
+    if (descend && node.firstChild) node = node.firstChild;
+    else {
+      while (node && node !== target && !node.nextSibling) node = node.parentNode;
+      node = node && node !== target ? node.nextSibling : null;
+    }
+  }
+  return { reason: 'sourceCoverage', evidence: { element: target } };
+}
 
-  function walk(element: Element, depth: number, insideWrapper = false): PageSegmentBlock | undefined {
-    if (depth > 24) return { reason: 'complexContent', evidence: { element, condition: 'depth', actual: depth, limit: 24 } };
-    const localLine = element === target ? line : undefined;
-    for (let child = localLine?.first ?? element.firstChild; child && child !== localLine?.before; child = child.nextSibling) {
-      if (++visited > 240) return { reason: 'complexContent', evidence: { element, condition: 'nodes', actual: visited, limit: 240 } };
+function ownsContainerContent(owner: Element, sources: readonly SegmentSource[], isExcluded?: (element: Element) => boolean): boolean {
+  const owned = new Set<Node>(sources.map(source => source.node));
+  let visited = 0;
+  function walk(element: Element, depth: number): boolean {
+    if (depth > 24) return false;
+    for (const child of element.childNodes) {
+      if (++visited > 240) return false;
+      if (owned.has(child)) continue;
       if (child instanceof Text) {
-        if (owned.has(child) || child.data.trim()) actual.push(child);
+        if (child.data.trim()) return false;
       } else if (child instanceof Element) {
         const role = classifyElement(child);
         if (role === 'prune' || isExcluded?.(child)) continue;
-        if (insideWrapper && !isTextWrapperElement(child)) {
-          return { reason: 'complexContent', detail: `<${child.localName}>`, evidence: describeWrapperEvidence(child) };
-        }
-        if (owned.has(child)) {
-          actual.push(child);
-          continue;
-        }
-        if (role === 'atom') return { reason: 'sourceCoverage', evidence: { element: target } };
-        const needsWrapperCheck = body && role !== 'inline';
-        if (child.localName === 'br' || (needsWrapperCheck && !isTextWrapperElement(child))) {
-          return { reason: 'complexContent', detail: `<${child.localName}>`, evidence: describeWrapperEvidence(child) };
-        }
-        const issue = walk(child, depth + 1, insideWrapper || needsWrapperCheck);
-        if (issue) return issue;
+        if (role === 'boundary' || role === 'atom' || role === 'ornament') return false;
+        const style = child.ownerDocument.defaultView?.getComputedStyle(child);
+        if (!style || !inlineDisplays.has(style.display)
+          || child.shadowRoot || child.assignedSlot || !walk(child, depth + 1)) return false;
       }
     }
+    return true;
   }
-
-  const issue = walk(target, 0);
-  if (issue) return issue;
-  if (actual.length !== sources.length || sources.some(({ node }, index) => node !== actual[index])) {
-    return { reason: 'sourceCoverage', evidence: { element: target } };
-  }
-}
-
-// 仅补充失败依据
-function describeWrapperEvidence(element: Element): NonNullable<PageSegmentBlock['evidence']> {
-  const constraints = textWrapperBlockers.split(', ').filter(selector => element.matches(selector));
-  if (!(element instanceof HTMLElement)) constraints.push('namespace');
-  if (element.shadowRoot) constraints.push('shadowRoot');
-  if (element.assignedSlot) constraints.push('assignedSlot');
-  const style = element.ownerDocument.defaultView?.getComputedStyle(element);
-  if (style) {
-    if (!textWrapperDisplays.has(style.display)) constraints.push(`display: ${style.display}`);
-    if (style.cssFloat === 'left' || style.cssFloat === 'right') constraints.push(`float: ${style.cssFloat}`);
-    if (style.position !== 'static' && style.position !== 'relative') constraints.push(`position: ${style.position}`);
-  }
-  return { element, condition: element.localName === 'br' ? 'break' : 'wrapper', constraints };
+  return walk(owner, 0);
 }
 
 function isTextWrapperElement(element: Element): boolean {
@@ -189,6 +201,8 @@ export function createInline(document: Document, source: SegmentInline, atom: bo
     }
   }
   const element = document.createElement(tag === 'a' && !href ? 'span' : tag);
+  const direction = original.getAttribute('dir');
+  if (direction && ['ltr', 'rtl', 'auto'].includes(direction)) element.setAttribute('dir', direction);
   if (element instanceof HTMLAnchorElement && href) {
     element.href = href.href;
     if (original.getAttribute('target') === '_blank') {
@@ -207,36 +221,6 @@ export function createInline(document: Document, source: SegmentInline, atom: bo
   return element;
 }
 
-function directChildOf(node: Node, parent: Element): ChildNode | undefined {
-  let child = node;
-  while (child.parentNode && child.parentNode !== parent) child = child.parentNode;
-  if (child.parentNode === parent) return child as ChildNode;
-}
-
-function isContentBoundary(node: Node): boolean {
-  return node instanceof Element && classifyElement(node) === 'boundary';
-}
-
-function lineIn(container: Element, sources: readonly SegmentSource[]): LineRange | undefined {
-  const firstSource = sources[0];
-  const lastSource = sources.at(-1);
-  if (!firstSource || !lastSource) return;
-  let first = directChildOf(firstSource.node, container);
-  const last = directChildOf(lastSource.node, container);
-  if (!first || !last) return;
-  let visited = 0;
-  while (first.previousSibling && !isContentBoundary(first.previousSibling)) {
-    if (++visited > 240) return;
-    first = first.previousSibling;
-  }
-  let before = last.nextSibling;
-  while (before && !isContentBoundary(before)) {
-    if (++visited > 240) return;
-    before = before.nextSibling;
-  }
-  if (first.previousSibling || before) return { first, before };
-}
-
 function isShortSegment(text: string): boolean {
   return !/[\r\n]/u.test(text) && Array.from(text).length <= 24 && text.split(/\s+/u).length <= 4;
 }
@@ -251,10 +235,18 @@ function hasClippingAncestor(container: Element, view: Window): boolean {
     const style = view.getComputedStyle(node);
     if (textWrapperDisplays.has(style.display)) continue;
     if (isLineClamped(style)) return true;
-    if (style.overflowY !== 'hidden' && style.overflowY !== 'clip') continue;
-    const height = node.computedStyleMap?.().get('height')?.toString();
-    if ((height && height !== 'auto') || (style.maxHeight && style.maxHeight !== 'none')
-      || node.scrollHeight > node.clientHeight + 1) return true;
+    const height = node.computedStyleMap?.().get('height')?.toString()
+      ?? (node instanceof HTMLElement ? node.style.height : '');
+    const parentStyle = node.parentElement && view.getComputedStyle(node.parentElement);
+    const sizedItem = !!parentStyle && (parentStyle.display === 'grid'
+      || (parentStyle.display === 'flex' && parentStyle.flexDirection === 'column'
+        && parseFloat(style.flexGrow) > 0));
+    const inset = style.position === 'absolute' && style.top !== 'auto' && style.bottom !== 'auto';
+    const constrained = sizedItem || inset || (!!height && height !== 'auto') || (!!style.maxHeight && style.maxHeight !== 'none')
+      || node.scrollHeight > node.clientHeight + 1;
+    // 有限滚动区承接新增高度
+    if (constrained && ['auto', 'scroll', 'overlay'].includes(style.overflowY)) return false;
+    if (constrained && ['hidden', 'clip'].includes(style.overflowY)) return true;
   }
   return false;
 }
@@ -264,8 +256,49 @@ function findTableCell(root: Element, table: Element): Element | null {
   return cell?.closest('table') === table ? cell : null;
 }
 
+function fragmentPlacement(segment: TranslationSegment, owner: Element, cell: Element | null, view: Window): PageSegmentBlock | Placement {
+  let after: ChildNode = segment.sources.at(-1)!.node;
+  let visited = 0;
+  for (;;) {
+    after = afterInlineAttachments(after);
+    const parent = after.parentElement;
+    if (!parent || parent === owner) break;
+    const style = view.getComputedStyle(parent);
+    if (!inlineDisplays.has(style.display) || ['inline-flex', 'inline flex', 'inline-grid', 'inline grid'].includes(style.display) || parent.shadowRoot || parent.assignedSlot
+      || parent.matches('code, kbd, samp, [translate="no"], .notranslate')
+      || style.cssFloat !== 'none' || !['static', 'relative'].includes(style.position)) break;
+    let next = after.nextSibling;
+    while (next) {
+      if (++visited > 240) return { reason: 'complexContent', evidence: { element: parent, condition: 'nodes', actual: visited, limit: 240 } };
+      if (next instanceof Text && next.data.trim()) break;
+      if (next instanceof Element && classifyElement(next) !== 'prune' && !segment.isExcluded?.(next)) break;
+      next = next.nextSibling;
+    }
+    if (next) break;
+    after = parent;
+  }
+  const container = after.parentElement;
+  if (!container || container.namespaceURI !== 'http://www.w3.org/1999/xhtml' || container.matches(restrictedContainer)) {
+    return { reason: 'parentLayout', evidence: { element: container ?? owner, condition: 'parent' } };
+  }
+  const unsafe = container.closest(unsafeInsertionAncestors);
+  if (unsafe) return { reason: 'unsafeAncestor', evidence: { element: unsafe, condition: 'ancestor' } };
+  const style = view.getComputedStyle(container);
+  const flow = flowDisplays.has(style.display) || container === cell;
+  const inline = isTextWrapperElement(container) && !container.matches('code, kbd, samp, [translate="no"], .notranslate');
+  if ((!flow && !inline) || container.shadowRoot || container.assignedSlot
+    || style.cssFloat !== 'none' || !['static', 'relative'].includes(style.position) || hasClippingAncestor(container, view)) {
+    return { reason: 'rootLayout', evidence: { element: container } };
+  }
+  const wrapping = !/(?:\bnowrap\b|^pre$)/u.test(style.whiteSpace);
+  return { container, before: after.nextSibling, style,
+    mode: isShortSegment(segment.original) && wrapping ? 'inline' : flow ? 'block' : 'break' };
+}
+
 function bilingualPlacement(segment: TranslationSegment): PageSegmentBlock | Placement {
   const { root, sources } = segment;
+  const invalid = checkSourcesValid(root, sources, segment.isExcluded);
+  if (invalid) return invalid;
   const unsafeAncestor = root.closest(unsafeInsertionAncestors);
   if (unsafeAncestor) return { reason: 'unsafeAncestor', detail: `<${unsafeAncestor.localName}>`, evidence: { element: unsafeAncestor, condition: 'ancestor' } };
   const table = root.closest('table');
@@ -286,15 +319,13 @@ function bilingualPlacement(segment: TranslationSegment): PageSegmentBlock | Pla
 
     const isCell = owner === cell;
     const isFlow = flowDisplays.has(style.display);
-    const line = owner === root && (isFlow || isCell) ? lineIn(owner, sources) : undefined;
-    const issue = checkCoverage(owner, sources, true, line, segment.isExcluded);
-    if (issue) return issue;
+    if (!ownsContainerContent(owner, sources, segment.isExcluded)) {
+      return fragmentPlacement(segment, owner, cell, view);
+    }
 
     const wrapping = !/(?:\bnowrap\b|^pre$)/u.test(style.whiteSpace);
     let placement: Placement | undefined;
-    if (line) {
-      placement = { container: owner, before: line.before, style, mode: short && wrapping ? 'inline' : 'break' };
-    } else if (isCell) {
+    if (isCell) {
       placement = { container: owner, before: null, style, mode: short && wrapping ? 'inline' : 'break' };
     } else if (heading && owner === root && owner !== heading && (isFlow || style.display === 'inline-block' || style.display === 'inline')
       && !owner.localName.includes('-')) {
@@ -317,13 +348,15 @@ function bilingualPlacement(segment: TranslationSegment): PageSegmentBlock | Pla
     const inside = owner.matches('li, dd, figcaption, dt') || parent.matches(restrictedContainer);
     const blockItem = isFlow || style.display === 'flex' || style.display === 'grid'
       || (style.display === '-webkit-box' && isLineClamped(style));
-    if (!inside && blockItem && (flowDisplays.has(parentStyle.display) || column) && !hasClippingAncestor(parent, view)) {
+    if (!inside && blockItem && (flowDisplays.has(parentStyle.display) || column || parent === cell) && !hasClippingAncestor(parent, view)) {
       const originalParagraph = heading || owner.querySelector(headingSelector) ? undefined : owner;
       return { container: parent, before: owner.nextSibling, style, mode: 'block', originalParagraph };
     }
     if ((isFlow || style.display === 'inline-block') && !hasClippingAncestor(owner, view)) {
       return { container: owner, before: null, style, mode: 'block' };
     }
+
+    if (blockItem) return { reason: 'rootLayout', evidence: { element: owner } };
 
     lastBlock = { reason: 'parentLayout', detail: `<${parent.localName}> ${parentStyle.display}`, evidence: { element: parent, condition: 'parent' } };
     if (owner === heading) break;
@@ -390,8 +423,7 @@ export function getPageSegmentBlock(segment: TranslationSegment, mode: DisplayMo
     return 'reason' in placement ? placement : undefined;
   }
   if (!stillMatches(segment)) return { reason: 'stale' };
-  if (usesInPlaceText(segment, mode)) return checkCoverage(segment.anchor, segment.sources, false,
-    lineIn(segment.anchor, segment.sources), segment.isExcluded);
+  if (usesInPlaceText(segment, mode)) return checkSourcesValid(segment.anchor, segment.sources, segment.isExcluded);
   const placement = segment.siteParagraphText !== undefined ? siteParagraphPlacement(segment) : bilingualPlacement(segment);
   if ('reason' in placement) return placement;
 }
@@ -455,6 +487,10 @@ function insertBilingual(segment: TranslationSegment, layout: InlineLayout, disp
     }
     const source = inline.get(marker.id);
     if (!source) return 'inlineOrder';
+    if (source.ornament) {
+      if (marker.kind !== 'atom') return 'inlineOrder';
+      continue;
+    }
     if (marker.kind === 'close') {
       if (current.id !== marker.id) return 'inlineOrder';
       stack.pop();
@@ -480,8 +516,7 @@ function insertBilingual(segment: TranslationSegment, layout: InlineLayout, disp
 function replaceTextInPlace(
   segment: TranslationSegment, layout: InlineLayout, write: (node: Text, value: string) => void,
 ): Edit | ApplySkipReason {
-  const issue = checkCoverage(segment.anchor, segment.sources, false,
-    lineIn(segment.anchor, segment.sources), segment.isExcluded);
+  const issue = checkSourcesValid(segment.anchor, segment.sources, segment.isExcluded);
   if (issue) return applySkipReason(issue);
   const original = readLayout(segment.text);
   if (layout.markers.length !== original.markers.length
@@ -562,7 +597,8 @@ export function createPageTranslationRenderer(onTextWrite?: (node: Text, before:
       if (!('element' in edit) || edit.segment.liveTimer) continue;
       const { anchor } = edit.segment;
       if (anchor.isConnected && !changed.some(target => target.contains(anchor) || anchor.contains(target))) continue;
-      if (!edit.element.isConnected || !stillMatches(edit.segment)) {
+      if (!edit.element.isConnected || !stillMatches(edit.segment)
+        || (edit.segment.siteParagraphText === undefined && checkSourcesValid(edit.segment.root, edit.segment.sources, edit.segment.isExcluded))) {
         restore([id]);
         removed.push(id);
       } else syncBilingualVisibility(edit);
@@ -582,6 +618,7 @@ export function createPageTranslationRenderer(onTextWrite?: (node: Text, before:
         : source.value),
     }));
     if (segment.liveTimer ? !readLiveValues(segment.liveTimer) : !stillMatches({ ...segment, sources })) return;
+    if (!segment.liveTimer && segment.siteParagraphText === undefined && checkSourcesValid(segment.root, sources, segment.isExcluded)) return;
     return sources;
   }
 
@@ -727,7 +764,7 @@ export function createPageTranslationRenderer(onTextWrite?: (node: Text, before:
       const changed = sources.some(({ node, parent, value }) => !anchor.contains(node)
         || node.parentElement !== parent || (node instanceof Text
           ? node.data !== (translatedTexts.get(node)?.after ?? value) : node.textContent !== value));
-      if (changed || checkCoverage(anchor, sources, false, lineIn(anchor, sources), edit.segment.isExcluded)) restore([id]);
+      if (changed || checkSourcesValid(anchor, sources, edit.segment.isExcluded)) restore([id]);
     }
   }
 

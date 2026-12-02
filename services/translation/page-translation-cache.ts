@@ -8,7 +8,7 @@ export interface PageTranslationCache {
 
 export interface TranslationCacheScope {
   url: string;
-  kind: 'batch' | 'selection';
+  kind: 'batch' | 'selection' | 'subtitle';
   target: string;
   model: unknown;
   prompt: string;

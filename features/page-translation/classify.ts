@@ -1,7 +1,7 @@
 // 全文翻译 - 区域分类
 import siteRulesConfig from './site-rules.json';
 import { isDisplayMode } from '@/shared/settings.types';
-import { contentExclusionRules, createVisibilityCheck, isVisibleContentStyle, readonlyContentSelector } from './content-policy';
+import { contentExclusionRules, createVisibilityCheck, isInlineOrnament, isVisibleContentStyle, readonlyContentSelector } from './content-policy';
 
 interface SitePageRule {
   includeSelectors: readonly string[];
@@ -295,21 +295,22 @@ function findAncestorIn(element: Element | null, roots: ReadonlySet<Element>): E
 }
 
 function findControlRoots(root: Document | Element, canInclude: (element: Element) => boolean): Set<Element> {
-  const roots = new Set([...root.querySelectorAll(semanticControlSelector)].filter(canInclude));
+  const eligible = (element: Element) => canInclude(element) && !isInlineOrnament(element);
+  const roots = new Set([...root.querySelectorAll(semanticControlSelector)].filter(eligible));
   const classOnlyRoots = new Set<Element>();
   const styledControls = [...root.querySelectorAll(buttonClassSelector)];
-  if (root instanceof Element && root.matches(semanticControlSelector) && canInclude(root)) roots.add(root);
+  if (root instanceof Element && root.matches(semanticControlSelector) && eligible(root)) roots.add(root);
   if (root instanceof Element && root.matches(buttonClassSelector)) styledControls.unshift(root);
 
   for (const element of styledControls) {
-    if (!canInclude(element)) continue;
+    if (!eligible(element)) continue;
     const control = element.closest(semanticControlSelector) ?? element.closest(interactiveControlSelector);
     if (control && root.contains(control)) {
-      roots.add(control);
+      if (eligible(control)) roots.add(control);
       continue;
     }
 
-    const children = [...element.querySelectorAll(interactiveControlSelector)].filter(canInclude);
+    const children = [...element.querySelectorAll(interactiveControlSelector)].filter(eligible);
     if (children.length === 1) roots.add(children[0]!);
     if (children.length === 0) classOnlyRoots.add(element);
   }

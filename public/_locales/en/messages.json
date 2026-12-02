@@ -2041,5 +2041,128 @@
   },
   "srCountUnit": {
     "message": "websites"
+  },
+  "subtitleTitle": {
+    "message": "Wuji Translate · Video subtitles"
+  },
+  "subtitleReady": {
+    "message": "Click w to translate captions"
+  },
+  "subtitleAcquiring": {
+    "message": "Loading original captions…"
+  },
+  "subtitleTranslating": {
+    "message": "Translating captions…"
+  },
+  "subtitleDisplay": {
+    "message": "Display mode"
+  },
+  "subtitleBilingual": {
+    "message": "Bilingual"
+  },
+  "subtitleTranslation": {
+    "message": "Translation"
+  },
+  "subtitleOriginal": {
+    "message": "Original"
+  },
+  "subtitleLanguage": {
+    "message": "Caption language"
+  },
+  "subtitleUnknown": {
+    "message": "Original captions"
+  },
+  "subtitleTarget": {
+    "message": "Target language"
+  },
+  "subtitleFont": {
+    "message": "Size"
+  },
+  "subtitleReset": {
+    "message": "Reset position"
+  },
+  "subtitleContext": {
+    "message": "Title context included"
+  },
+  "subtitleNoContext": {
+    "message": "Title unavailable"
+  },
+  "subtitleCached": {
+    "message": "{count} cached lines"
+  },
+  "subtitleModelRateLimit": {
+    "message": "Model rate-limited. Try again later."
+  },
+  "subtitleSourceRateLimit": {
+    "message": "Caption source rate-limited. Try again later."
+  },
+  "subtitleAuth": {
+    "message": "Configure a model and API key in extension settings first."
+  },
+  "subtitleBudget": {
+    "message": "This caption batch exceeds the translation budget."
+  },
+  "subtitleTimeout": {
+    "message": "Translation timed out. Try again later."
+  },
+  "subtitleFailed": {
+    "message": "Translation failed. Original captions kept."
+  },
+  "subtitleSameLanguage": {
+    "message": "Caption language matches the target. Translation skipped."
+  },
+  "subtitleNeedsCC": {
+    "message": "Captions not loaded. Enable the player’s native CC and try again."
+  },
+  "subtitleUnavailable": {
+    "message": "No captions available for this video."
+  },
+  "subtitleDisabled": {
+    "message": "Translation is disabled for this site."
+  },
+  "subtitleFullscreenUnsupported": {
+    "message": "Caption overlay is unavailable in this playback mode. Native captions restored."
+  },
+  "subtitleActive": {
+    "message": "Captions enabled. Drag to reposition."
+  },
+  "subtitleAutomatic": {
+    "message": "Auto"
+  },
+  "subtitleAcquireFailed": {
+    "message": "Could not load captions. Try again later."
+  },
+  "subtitleSourceTrack": {
+    "message": "Source caption track"
+  },
+  "subtitleNoTrack": {
+    "message": "No captions available for this video."
+  },
+  "subtitleNoResponse": {
+    "message": "Caption loading timed out. Try again later."
+  },
+  "subtitleSourceRequestFailed": {
+    "message": "Caption request failed. Try again later."
+  },
+  "subtitleSourceEmpty": {
+    "message": "No caption content returned."
+  },
+  "subtitleParseFailed": {
+    "message": "Unsupported caption format."
+  },
+  "subtitleSourceTooLarge": {
+    "message": "Caption file is too large."
+  },
+  "subtitleBackdropPill": {
+    "message": "Soft"
+  },
+  "subtitleBackdropOutline": {
+    "message": "Clear"
+  },
+  "subtitleFontIncrease": {
+    "message": "Increase font size"
+  },
+  "subtitleFontDecrease": {
+    "message": "Decrease font size"
   }
 }

@@ -2,7 +2,7 @@
   "name": "wuji-translate",
   "description": "无机翻译 / Wuji Translate",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "engines": {
     "node": ">=22.18.0 <23"
@@ -15,8 +15,7 @@
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
     "compile": "vue-tsc --noEmit",
-    "postinstall": "wxt prepare",
-    "docs:generate": "node scripts/generate-docs.mjs"
+    "postinstall": "wxt prepare"
   },
   "dependencies": {
     "@lucide/vue": "1.65.0",

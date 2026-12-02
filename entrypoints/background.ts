@@ -1,3 +1,4 @@
+import { registerSubtitleBackground } from '@/features/subtitles/background';
 import { getDomain } from 'tldts';
 import { inputTranslationPort, inputTranslationWebPort, inputTranslationSettingsMessage, inputTranslationRefresh, inputTranslationFocus, inputTranslationLimit, isInputTranslationRequest, type InputTranslationEvent } from '@/shared/input-translation';
 import { getInputTranslationSettings } from '@/services/input-translation-settings';
@@ -61,6 +62,12 @@ function isModelMessage(value: unknown): value is ModelTestMessage | ModelCancel
 }
 
 export default defineBackground(() => {
+  registerSubtitleBackground({
+    disabled: isSelectionSiteDisabled,
+    settings: async () => ({ languages: await getTranslationLanguageSettings(browser.i18n.getUILanguage()), displayMode: await getDisplayMode(), messages: await getMenuMessages() }),
+    snapshot: getGlossaryMatcher,
+    match: (texts,target,host,snapshot) => matchTerminology(texts,target as TranslationLanguageCode,host,snapshot),
+  });
   const inputHintKey = 'inputTranslation:first-hint-done';
   let inputHintTask: Promise<unknown> = Promise.resolve();
   let inputHintLease: { tabId: number; frameId: number; url: string; token: string; expires: number } | undefined;

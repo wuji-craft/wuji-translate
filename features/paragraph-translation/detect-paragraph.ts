@@ -1,4 +1,5 @@
 import { findSiteParagraph, isExcludedForParagraph, navigationSelector, semanticControlSelector } from '@/features/page-translation/classify';
+import { afterInlineAttachments, isInlineOrnament } from '@/features/page-translation/content-policy';
 import { detectTextLanguage } from '@/services/language-detection';
 import type { TranslationLanguageCode } from '@/shared/languages';
 
@@ -124,7 +125,7 @@ function readParts(owner: Element, styleOf: ReadStyle, siteParagraph: boolean): 
       parts.push({ kind: 'text', node, preserve: !!node.parentElement?.closest(untranslated) });
     } else if (node instanceof Element) {
       const style = styleOf(node);
-      if (!isHidden(node, style) && !node.matches('img, svg, wbr')) {
+      if (!isHidden(node, style) && !node.matches('img, svg, wbr') && !isInlineOrnament(node, style)) {
         if (node.localName === 'br') {
           parts.push({ kind: 'break', node });
         } else if (siteParagraph && (node.matches(`${excluded}, ${unsafeAncestor}`)
@@ -263,10 +264,11 @@ function findCandidate(document: Document, point: ParagraphPoint): (ParagraphCan
   const prose = readProse(section, owner, controlCount, styleOf, siteParagraph);
   if (!first || !last || !prose) return;
 
-  const after = directChild(last, owner);
+  const lastChild = directChild(last, owner);
   // 保证可在直属子节点之间插入
   const laterParts = parts.slice(end).filter(part => part.kind !== 'text' || !!part.node.data.trim());
-  if (laterParts.some(part => directChild(part.node, owner) === after)) return;
+  if (laterParts.some(part => directChild(part.node, owner) === lastChild)) return;
+  const after = afterInlineAttachments(lastChild, element => !laterParts.some(part => directChild(part.node, owner) === element));
   const whole = !laterParts.length && !parts.slice(0, start).some(part => part.kind === 'boundary'
     || (part.kind === 'text' && !!part.node.data.trim()));
   const parent = owner.parentElement;
